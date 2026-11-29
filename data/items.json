@@ -1,5 +1,42 @@
 [
 {
+"cat": "logiciels",
+"title": "TiO 2 –PMMA Composite Films With Controlled Permittivity and Thickness for Antireflection Coatings on High‐Permittivity Surfaces",
+"url": "https://doi.org/10.1002/adpr.70304",
+"date": "2026-11-26",
+"source": "OpenAlex",
+"authors": "Mourad Elkailech, Mikko Kokkonen, Maria Väätäjä, Niina Halonen et al.",
+"venue": "Advanced Photonics Research",
+"abstract": "High reflection losses at interfaces of air and materials of high dielectric permittivity limit the performance of millimeter‐wave (mmWave) and sub‐terahertz (sub‐THz) devices. Inspired by quarter‐wave antireflective (AR) coatings applied in optical components, here we explore the feasibility of such matching layers…",
+"doi": "10.1002/adpr.70304",
+"cited_by": 0,
+"group": "Gwyddion",
+"oa": true,
+"oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adpr.70304",
+"id": "doi:10.1002/adpr.70304",
+"score": 40,
+"tags": [],
+"imp": 3,
+"pm": "Gwyddion utilisé sur une analyse que MountainsSPIP couvre : à comparer, argumentaire de remplacement.",
+"first_seen": "2026-11-29",
+"themes_sugg": [
+"particules",
+"courbes-force",
+"cd"
+],
+"contact": {
+"nom": "Mourad Elkailech",
+"orcid": "https://orcid.org/0009-0005-3828-9158",
+"institution": "University of Oulu",
+"certain": true
+},
+"contact_verif": "2026-11-29",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-11-29"
+},
+{
 "cat": "constructeurs",
 "title": "Atomic Force Microscopy (AFM) Market: Semiconductor",
 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdm4wemEybkR5alpQdUFUbUlaTHI3QmloeEpiOEJTNmdBcUN1bXZVVEVITWZVZkFGeEdaVG4wU1laRmFVdjdqWE80QjZtejFLbFdRd1BEdU1FWW80RUdxRnRxRks4OGN0eERVVWt2Y19Wa0tlOGpWQ3dBRGNkeEJmU2h2azNWU0JfR2Z0bg?oc=5",
@@ -328,7 +365,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-14"
+"donnees_verif": "2026-11-29"
 },
 {
 "cat": "constructeurs",
