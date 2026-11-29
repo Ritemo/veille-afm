@@ -978,5 +978,17 @@
   "donnees": "inconnu",
   "donnees_note": "Article payant, déclaration sur les données non consultée.",
   "donnees_url": ""
+ },
+ "t:1563f8a69f01d810": {
+  "titre_fr": "Marché de la microscopie à force atomique (AFM) : le semi-conducteur",
+  "resume": "Communiqué d'étude de marché diffusé sur openPR.com, consacré au marché de l'AFM et en particulier au segment des semi-conducteurs, avec Park Systems parmi les acteurs cités. La page n'a pas pu être lue cette nuit : cette fiche est rédigée à partir du titre seul. Ce type de communiqué présente en général des tendances et des acteurs du marché, sans données vérifiables détaillées.",
+  "points": [
+   "Source : communiqué openPR.com relayé par Google Actualités",
+   "Segment : semi-conducteurs",
+   "Acteur cité : Park Systems"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Communiqué en libre accès (page non lue cette nuit).",
+  "pour_toi": "Simple signal de contexte : l'AFM pour le semi-conducteur reste porteur, à garder en tête pour le positionnement de MountainsSPIP sur la métrologie industrielle, sans action immédiate."
  }
 }
