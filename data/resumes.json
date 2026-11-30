@@ -990,5 +990,21 @@
   "acces": "gratuit",
   "acces_note": "Communiqué en libre accès (page non lue cette nuit).",
   "pour_toi": "Simple signal de contexte : l'AFM pour le semi-conducteur reste porteur, à garder en tête pour le positionnement de MountainsSPIP sur la métrologie industrielle, sans action immédiate."
+ },
+ "doi:10.1002/adpr.70304": {
+  "titre_fr": "Films composites TiO2-PMMA à permittivité et épaisseur contrôlées pour des revêtements antireflet sur surfaces à haute permittivité",
+  "resume": "Les interfaces entre l'air et les matériaux à forte permittivité provoquent de fortes pertes par réflexion pour les composants ondes millimétriques et sub-térahertz visés par la future 6G. Les auteurs transposent le principe des couches antireflet quart d'onde de l'optique en déposant des films composites de nanoparticules de TiO2 dans du PMMA, dont la permittivité et l'épaisseur sont ajustées. Sur silicium et sur alumine polycristalline, ces revêtements réduisent nettement les réflexions de Fresnel, avec une transmission portée à environ 90 % et 85 % à 400 GHz, en accord avec les simulations par éléments finis. Ils améliorent aussi la bande d'arrêt d'un filtre à résonateurs à anneaux fendus conçu pour 300 GHz.",
+  "points": [
+   "Technique : couches antireflet quart d'onde en composite TiO2-PMMA, comparées à des simulations par éléments finis",
+   "Échantillon : wafers de silicium et substrats d'alumine polycristalline",
+   "Logiciel : Gwyddion, repéré par la veille ; son usage exact n'est pas décrit dans le résumé",
+   "Résultat : transmission jusqu'à environ 90 % (Si) et 85 % (Al2O3) à 400 GHz"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Article en accès libre chez l'éditeur (Wiley)",
+  "pour_toi": "Cas typique de caractérisation de films (épaisseur, rugosité) traitée sous Gwyddion par un labo de l'Université d'Oulu : bon candidat pour montrer les outils films minces et particules de MountainsSPIP.",
+  "donnees": "inconnu",
+  "donnees_note": "Déclaration de disponibilité des données non vérifiée : page de l'éditeur inaccessible cette nuit.",
+  "donnees_url": ""
  }
 }
