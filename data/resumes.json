@@ -1042,5 +1042,43 @@
   "acces": "inconnu",
   "acces_note": "Page de présentation publique ; le rapport complet est généralement vendu.",
   "pour_toi": "Contexte de marché seulement : utile si tu prépares un argumentaire sur la demande en métrologie AFM pour les semi-conducteurs, sinon à classer sans action."
+ },
+ "t:821c45cb7d6a3425": {
+  "titre_fr": "Gwyddion 2.72",
+  "resume": "Une nouvelle version du logiciel libre d'analyse AFM Gwyddion (2.72) a été publiée le 1er décembre 2026 sur SourceForge. La page de téléchargement et le site du projet n'ont pas pu être lus cette nuit : cette fiche est rédigée à partir du seul titre. Le détail des nouveautés (modules, formats de fichiers, corrections) reste donc à consulter.",
+  "points": [
+   "Logiciel : Gwyddion, libre et gratuit, concurrent direct en analyse AFM",
+   "Date : version publiée le 1er décembre 2026"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Logiciel libre téléchargeable gratuitement",
+  "pour_toi": "Parcourir la liste des nouveautés de la 2.72 pour repérer les nouveaux formats de fichiers lus et les modules d'analyse ajoutés, et vérifier que MountainsSPIP couvre les mêmes besoins."
+ },
+ "t:a05efb001ec144f8": {
+  "titre_fr": "Prévisions du marché de la microscopie à force atomique (2026-2036)",
+  "resume": "Le cabinet Future Market Insights publie une étude de prévision du marché mondial de l'AFM sur la période 2026-2036, relayée par Google Actualités. L'article n'a pas pu être lu cette nuit : la fiche est rédigée à partir du titre seul. Ce type d'étude cite en général les principaux constructeurs (dont Bruker) et des estimations de croissance, à vérifier dans la source.",
+  "points": [
+   "Source : Future Market Insights, étude de marché commerciale",
+   "Période : prévisions 2026-2036"
+  ],
+  "acces": "inconnu",
+  "acces_note": "Résumé public probable, rapport complet généralement payant",
+  "pour_toi": "Contexte marché utile pour un argumentaire produit : regarder si l'étude donne des tendances par application ou par région exploitables pour la feuille de route MountainsSPIP."
+ },
+ "doi:10.1364/boe.614074": {
+  "titre_fr": "Imagerie en microscopie champ proche sub-térahertz pour aider au diagnostic des caries de la dentine",
+  "resume": "Les auteurs comparent de la dentine humaine saine et cariée avec un microscope optique en champ proche à diffusion (s-SNOM) fonctionnant à 100 GHz, d'une résolution latérale d'environ 100 nm. Topographie, amplitude et phase des harmoniques du signal champ proche sont enregistrées en même temps. Dans la dentine saine, l'amplitude décroît de la dentine intertubulaire à la dentine péritubulaire puis à la lumière des tubules ; la dentine cariée montre une structure désorganisée, une amplitude plus faible et plus hétérogène. Les résultats sont confortés par MEB-EDS et spectroscopie FTIR.",
+  "points": [
+   "Technique : s-SNOM à 100 GHz, topographie et amplitude/phase simultanées",
+   "Échantillon : dentine humaine saine et cariée, ex vivo",
+   "Résultat : amplitude champ proche plus faible et plus hétérogène dans la dentine cariée",
+   "Logiciel : non précisé dans le résumé"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Article en accès libre chez l'éditeur (Optica)",
+  "pour_toi": "Les cartes multicanal s-SNOM (hauteur, amplitude, phase par harmonique) sont un cas d'usage pour les studios multicanal et la corrélation de MountainsSPIP : vérifier que les fichiers de ce type d'instrument s'importent bien.",
+  "donnees": "inconnu",
+  "donnees_note": "Article non consulté cette nuit (site inaccessible), déclaration de données non vérifiée.",
+  "donnees_url": ""
  }
 }
