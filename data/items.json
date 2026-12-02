@@ -1,5 +1,80 @@
 [
 {
+"cat": "litterature",
+"title": "Raw and Processed Data: Mechanotool: a fully automatic fast force curve map processing tool for nanomechanical mapping of cells and soft films by atomic force microscopy",
+"url": "https://doi.org/10.5281/zenodo.24375355",
+"date": "2026-11-19",
+"source": "OpenAlex",
+"authors": "Mauricio Cano, Sophie Strawbridge, Beatriz Cantero, Aurora Dols-Pérez et al.",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"abstract": "The dataset contains the AFM raw data (35 .jpk-qi-dat files and 1 .ARDF file) and the processed files of the data corresponding to Fig.1-Fig.4 of the article: Mechanotool: a fully automatic fast force curve map processing tool for nanomechanical mapping of cells and soft films by atomic force microscopy. Most data…",
+"doi": "10.5281/zenodo.24375355",
+"cited_by": 0,
+"group": "Courbes de force",
+"oa": true,
+"oa_url": "https://doi.org/10.5281/zenodo.24375355",
+"id": "doi:10.5281/zenodo.24375355",
+"score": 30,
+"tags": [
+"force curve"
+],
+"imp": 3,
+"pm": "Méthode d'analyse automatisée sur un sujet MountainsSPIP : piste de fonctionnalité.",
+"first_seen": "2026-12-02",
+"themes_sugg": [
+"courbes-force"
+],
+"contact": {
+"nom": "Gabriel Gomila",
+"orcid": "https://orcid.org/0000-0002-1949-1757",
+"institution": "Barcelona Institute of Science and Technology",
+"certain": false
+},
+"contact_verif": "2026-12-02",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-02"
+},
+{
+"cat": "litterature",
+"title": "Raman-Detected Quantum Dot Microscopy for Nanoscale Electrostatic Potential Imaging",
+"url": "https://doi.org/10.1021/acs.nanolett.6c04591",
+"date": "2026-12-01",
+"source": "OpenAlex",
+"authors": "Jiří Doležal, Amandeep Sagwal, Rodrigo Cezar de Campos Ferreira, Martin Švec",
+"venue": "Nano Letters",
+"abstract": "Quantification of electrostatic potentials at the nanoscale is crucial for understanding the material properties across multiple length scales. Currently, one of the most successful approaches relies on the charging response of a molecular quantum dot (QD) suspended on the tip of a scanning probe microscope and…",
+"doi": "10.1021/acs.nanolett.6c04591",
+"cited_by": 0,
+"group": "Champ proche (s-SNOM, TERS)",
+"oa": true,
+"oa_url": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c04591/69341008/acs.nanolett.6c04591.pdf",
+"id": "doi:10.1021/acs.nanolett.6c04591",
+"score": 30,
+"tags": [
+"revue majeure"
+],
+"imp": 2,
+"pm": "Tendance scientifique sur une analyse couverte par Mountains : veille de fond utile.",
+"first_seen": "2026-12-02",
+"themes_sugg": [
+"courbes-force",
+"spectral"
+],
+"contact": {
+"nom": "Jiří Doležal",
+"orcid": "https://orcid.org/0000-0002-3365-5068",
+"institution": "Czech Academy of Sciences",
+"certain": true
+},
+"contact_verif": "2026-12-02",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-02"
+},
+{
 "cat": "sorties",
 "title": "Gwyddion 2.72",
 "url": "https://sourceforge.net/projects/gwyddion/files/gwyddion/2.72/",
@@ -1147,7 +1222,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [],
 "contact": {
 "nom": "Sujit Das",
@@ -1308,7 +1383,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "courbes-force"
 ],
@@ -1343,7 +1418,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [],
 "contact": {
 "nom": "Alexander S. Parker",
@@ -1375,7 +1450,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "particules"
 ],
@@ -1411,7 +1486,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "spectral",
 "afm-ir"
@@ -1447,7 +1522,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "spectral"
 ],
@@ -1481,7 +1556,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [],
 "contact": {
 "nom": "Khalid Thamer Althagafy",
@@ -1512,7 +1587,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "spectral"
 ],
@@ -1547,7 +1622,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [],
 "contact": {
 "nom": "Kazukuni Tahara",
@@ -1581,7 +1656,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "clustering"
 ],
@@ -1616,7 +1691,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [],
 "contact": {
 "nom": "Chandra Sekhar Rakurty",
@@ -1648,7 +1723,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [],
 "contact": {
 "nom": "Özge Sağlam",
@@ -1718,7 +1793,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "courbes-force",
 "clustering",
@@ -1796,7 +1871,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "courbes-force"
 ],
@@ -1887,7 +1962,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [],
 "contact": {
 "nom": "Noriyuki Kodera",
@@ -1954,7 +2029,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [],
 "contact": {
 "nom": "Rupali Agnihotri",
@@ -1989,7 +2064,7 @@
 "donnees": "demande",
 "donnees_note": "Sur demande aux auteurs (déclaration de l'article)",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "iv"
 ],
@@ -2089,7 +2164,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "particules"
 ],
@@ -2126,7 +2201,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "courbes-force"
 ],
@@ -2161,7 +2236,7 @@
 "donnees": "demande",
 "donnees_note": "Sur demande aux auteurs (déclaration de l'article)",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [],
 "contact": {
 "nom": "Jan Schultheiß",
@@ -2196,7 +2271,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "spectral",
 "cd"
@@ -2234,7 +2309,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "iv"
 ],
@@ -2271,7 +2346,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "cd"
 ],
@@ -2368,7 +2443,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-17",
+"donnees_verif": "2026-12-02",
 "themes_sugg": [
 "courbes-force"
 ],
