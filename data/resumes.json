@@ -1080,5 +1080,36 @@
   "donnees": "inconnu",
   "donnees_note": "Article non consulté cette nuit (site inaccessible), déclaration de données non vérifiée.",
   "donnees_url": ""
+ },
+ "doi:10.5281/zenodo.24375355": {
+  "titre_fr": "Données brutes et traitées de Mechanotool, outil automatique et rapide de traitement des cartes de courbes de force pour la cartographie nanomécanique de cellules et de films souples par AFM",
+  "resume": "Il s'agit d'un jeu de données déposé sur Zenodo, pas d'un article. Il réunit les fichiers AFM bruts et leurs versions traitées correspondant aux figures 1 à 4 de l'article qui présente Mechanotool, un outil de traitement automatique des cartes de courbes de force. On y trouve 35 fichiers JPK QI et 1 fichier Asylum ARDF, surtout sur des macrophages THP-1, plus quelques mesures sur films minces d'hydrogel et sur le squelette de bactéries câbles.",
+  "points": [
+   "Technique : cartographie de courbes de force (mode QI JPK et Asylum)",
+   "Échantillon : macrophages THP-1 (32 fichiers), films minces d'hydrogel (2), squelette de bactéries câbles (1)",
+   "Logiciel : Mechanotool, outil des auteurs",
+   "Formats : .jpk-qi-dat et .ARDF"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Jeu de données en libre accès sur Zenodo",
+  "pour_toi": "Un lot de vrais fichiers JPK QI et ARDF à télécharger pour tester l'import et l'analyse de cartes de force dans MountainsSPIP, et pour comparer tes résultats avec ceux de Mechanotool (équipe de Gabriel Gomila, IBEC Barcelone).",
+  "donnees": "libres",
+  "donnees_note": "L'élément est lui-même le dépôt public des données brutes et traitées sur Zenodo.",
+  "donnees_url": "https://doi.org/10.5281/zenodo.24375355"
+ },
+ "doi:10.1021/acs.nanolett.6c04591": {
+  "titre_fr": "Microscopie à boîte quantique détectée par Raman pour imager le potentiel électrostatique à l'échelle nanométrique",
+  "resume": "La microscopie à boîte quantique mesure les potentiels électrostatiques grâce à une molécule fixée au bout de la pointe, dont on suit les changements de charge par spectroscopie de force dynamique. Les auteurs proposent de détecter ces changements de charge par voie optique, pour aller plus vite et simplifier la mesure. Ils montrent que l'intensité de la diffusion Raman exaltée par pointe (TERS) suit étroitement l'état de charge de la molécule, ce qui leur permet de cartographier quantitativement le potentiel d'un atome unique. Ils expliquent ce phénomène par le passage entre régimes Raman résonant et non résonant.",
+  "points": [
+   "Technique : microscopie à boîte quantique (QDM) et TERS",
+   "Échantillon : atome unique, molécule fixée en bout de pointe",
+   "Résultat : intensité Raman corrélée à la charge de la molécule, carte quantitative du potentiel électrostatique"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Article en accès libre chez l'éditeur (Nano Letters)",
+  "pour_toi": "Recherche très amont, mais à garder en tête : si le TERS devient un moyen de lire des grandeurs électriques, MountainsSPIP devra savoir superposer cartes spectrales Raman et cartes de potentiel.",
+  "donnees": "inconnu",
+  "donnees_note": "Article non consulté cette nuit, déclaration de disponibilité des données non vérifiée.",
+  "donnees_url": ""
  }
 }
