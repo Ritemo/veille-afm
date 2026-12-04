@@ -1111,5 +1111,21 @@
   "donnees": "inconnu",
   "donnees_note": "Article non consulté cette nuit, déclaration de disponibilité des données non vérifiée.",
   "donnees_url": ""
+ },
+ "doi:10.64898/2026.11.30.770348": {
+  "titre_fr": "Cartographier à la fois la rigidité et la fluidité des cellules à partir d'indentations AFM classiques",
+  "resume": "Les cellules sont viscoélastiques, mais mesurer leur fluidité par AFM demande d'habitude un temps de maintien en fin d'indentation pour suivre la relaxation de la force, ce qui allonge beaucoup les acquisitions. Les auteurs montrent qu'on peut extraire l'exposant de relaxation en loi de puissance (noté βΔ) directement des courbes de force standard, sans maintien. Sur des cartes appariées des mêmes cellules, βΔ concorde avec la valeur mesurée avec maintien aussi bien que deux mesures répétées du module élastique (corrélation de Spearman supérieure à 0,9). La méthode retrouve les effets de perturbations du cytosquelette et osmotiques, et permet de réanalyser des cartes de force archivées dans un même espace rigidité-fluidité.",
+  "points": [
+   "Technique : cartes d'indentation AFM (force volume), relaxation viscoélastique en loi de puissance",
+   "Échantillon : cellules MDCK et autres types cellulaires, traitées à la blebbistatine ou au mannitol",
+   "Logiciel : COBRA, logiciel libre des auteurs à base d'apprentissage automatique pour traiter les courbes de force",
+   "Résultat : βΔ obtenu sans maintien, concordance avec la mesure classique (rho de Spearman supérieur à 0,9)"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Prépublication bioRxiv en libre accès",
+  "pour_toi": "Une nouvelle grandeur de fluidité calculable sur des cartes de force déjà acquises : piste concrète pour l'analyse des courbes de force dans MountainsSPIP, et COBRA (libre, gratuit) est un concurrent à surveiller sur ce créneau ; l'équipe de Mount Sinai (Evren Azeloglu) est un contact possible.",
+  "donnees": "inconnu",
+  "donnees_note": "Le code d'analyse (COBRA) est libre ; la disponibilité des données brutes n'a pas pu être vérifiée cette nuit (site inaccessible).",
+  "donnees_url": ""
  }
 }
