@@ -1,6 +1,42 @@
 [
 {
 "cat": "litterature",
+"title": "Simultaneous mapping of cell stiffness and fluidity from standard AFM indentation",
+"url": "https://doi.org/10.64898/2026.11.30.770348",
+"date": "2026-12-01",
+"source": "OpenAlex",
+"authors": "Jonathan C. Haydak, Emily M. Carvalho, Jacob Wright, Deepak Vashishth et al.",
+"venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+"abstract": "Atomic force microscopy (AFM) indentation routinely measures the microscale elastic stiffness of cells and other soft biological samples; but cells are viscoelastic, dissipating part of the energy put into them. This dissipation, or fluidity, can be quantified by holding the AFM piezo at the end of each indentation…",
+"doi": "10.64898/2026.11.30.770348",
+"cited_by": 0,
+"group": "Courbes de force",
+"oa": true,
+"oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/01/2026.11.30.770348.full.pdf",
+"id": "doi:10.64898/2026.11.30.770348",
+"score": 20,
+"tags": [],
+"imp": 2,
+"pm": "Tendance scientifique sur une analyse couverte par Mountains : veille de fond utile.",
+"first_seen": "2026-12-04",
+"themes_sugg": [
+"courbes-force",
+"ndma"
+],
+"contact": {
+"nom": "Evren U. Azeloglu",
+"orcid": "https://orcid.org/0000-0001-6137-109X",
+"institution": "Icahn School of Medicine at Mount Sinai",
+"certain": true
+},
+"contact_verif": "2026-12-04",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-04"
+},
+{
+"cat": "litterature",
 "title": "Raw and Processed Data: Mechanotool: a fully automatic fast force curve map processing tool for nanomechanical mapping of cells and soft films by atomic force microscopy",
 "url": "https://doi.org/10.5281/zenodo.24375355",
 "date": "2026-11-19",
