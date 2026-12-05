@@ -1,6 +1,42 @@
 [
 {
 "cat": "litterature",
+"title": "Machine‐Learning Assisted Atomic Force Microscopy for Nanoscale Viscoelastic Characterization",
+"url": "https://doi.org/10.1002/aisy.70674",
+"date": "2026-12-03",
+"source": "OpenAlex",
+"authors": "Santiago Mendoza-Silva, Nick Wansink, Farbod Alijani, U. Staufer et al.",
+"venue": "Advanced Intelligent Systems",
+"abstract": "Multifrequency atomic force microscopy encompasses a powerful class of techniques for characterizing nanomechanical properties. These methods encode the rich nonlinear tip–sample interaction into the cantilever spectral response, offering multiple information channels for probing materials. However, extracting…",
+"doi": "10.1002/aisy.70674",
+"cited_by": 0,
+"group": "Machine learning et AFM",
+"oa": true,
+"oa_url": "https://doi.org/10.1002/aisy.70674",
+"id": "doi:10.1002/aisy.70674",
+"score": 20,
+"tags": [],
+"imp": 2,
+"pm": "Tendance scientifique sur une analyse couverte par Mountains : veille de fond utile.",
+"first_seen": "2026-12-05",
+"themes_sugg": [
+"courbes-force",
+"ndma"
+],
+"contact": {
+"nom": "Pierpaolo Belardinelli",
+"orcid": "https://orcid.org/0000-0003-2579-9667",
+"institution": "Marche Polytechnic University",
+"certain": false
+},
+"contact_verif": "2026-12-05",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-05"
+},
+{
+"cat": "litterature",
 "title": "Simultaneous mapping of cell stiffness and fluidity from standard AFM indentation",
 "url": "https://doi.org/10.64898/2026.11.30.770348",
 "date": "2026-12-01",
@@ -524,7 +560,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-11-20"
+"donnees_verif": "2026-12-05"
 },
 {
 "cat": "litterature",
