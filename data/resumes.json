@@ -1127,5 +1127,20 @@
   "donnees": "inconnu",
   "donnees_note": "Le code d'analyse (COBRA) est libre ; la disponibilité des données brutes n'a pas pu être vérifiée cette nuit (site inaccessible).",
   "donnees_url": ""
+ },
+ "doi:10.1002/aisy.70674": {
+  "titre_fr": "Microscopie à force atomique assistée par apprentissage automatique pour la caractérisation viscoélastique à l'échelle nanométrique",
+  "resume": "En AFM multifréquence, remonter aux propriétés viscoélastiques quantitatives est difficile : le problème inverse est très sensible aux valeurs de départ et peut donner une mauvaise identification. Les auteurs proposent une méthode d'apprentissage automatique (régression parcimonieuse guidée par la physique) qui identifie directement, à partir des mesures, les parts conservative et dissipative de l'interaction pointe-échantillon. Une optimisation de Pareto retient le plus petit jeu de termes qui décrit bien la dynamique, sans imposer un modèle de force unique, et la force est reconstruite sans inverser la fonction de transfert du levier. Validée en AFM à intermodulation, la méthode produit des cartes nanométriques de raideur effective et d'amortissement sur des polymères mous.",
+  "points": [
+   "Technique : AFM multifréquence, AFM à intermodulation",
+   "Échantillon : polyuréthane, domaines de polyéthylène basse densité dans une matrice de polystyrène",
+   "Résultat : cartes nanométriques de raideur effective et d'amortissement, sans modèle de force imposé à l'avance"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Article en accès libre chez l'éditeur (Advanced Intelligent Systems).",
+  "pour_toi": "Une piste pour la cartographie viscoélastique dans MountainsSPIP : identifier le modèle de force à partir des données plutôt que d'en imposer un, à garder en tête pour les modules courbes de force et nanomécanique dynamique.",
+  "donnees": "inconnu",
+  "donnees_note": "Déclaration de disponibilité des données non vérifiée : la page de l'article n'était pas accessible lors de la rédaction.",
+  "donnees_url": ""
  }
 }
