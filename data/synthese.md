@@ -1,12 +1,12 @@
-**Semaine calme : aucune sortie concurrente ni citation de Mountains, mais trois publications sous Gwyddion et NanoScope Analysis à exploiter.**
+**Semaine calme côté concurrence, avec Gwyddion 2.72 à regarder et deux articles en plein dans tes thèmes nanomécaniques.**
 
 # À traiter
 
-- **Haute** : [Films zéine-cellulose, résonance de contact AFM-Lorentz et analyse thermique locale](https://doi.org/10.1039/d6ra09384a) (RSC Advances). Gwyddion utilisé sur de la nanomécanique locale, ton terrain. Action : regarder quelles cartes ils ont produites et vérifier que MountainsSPIP sait importer et traiter des données de résonance de contact ; auteurs à contacter comme futurs utilisateurs.
-- **Haute** : [Gravure atomique du niobium par plasmas O2 et H2/SF6](https://doi.org/10.48550/arxiv.2611.26735) (arXiv). Rugosité mesurée sous NanoScope Analysis, dans le monde des qubits supraconducteurs. Action : bonne référence pour un argumentaire « rugosité sub-nanométrique » face à Bruker.
-- **Haute** : [Films TiO2-PMMA antireflet](https://doi.org/10.1002/adpr.70304) (Advanced Photonics Research). Gwyddion pour l'épaisseur et la rugosité. Action : cas d'usage simple à comparer avec un rapport MountainsSPIP.
+- **Haute** [Gwyddion 2.72](https://sourceforge.net/projects/gwyddion/files/gwyddion/2.72/) : nouvelle version du concurrent gratuit. Parcours les notes de version, repère les nouveaux formats de fichiers et vérifie qu'on les importe bien dans MountainsSPIP.
+- **Haute** [Mechanotool](https://doi.org/10.5281/zenodo.24375355) : outil entièrement automatique pour traiter des cartes de courbes de force sur cellules et films mous, avec données brutes publiées. Teste leurs fichiers dans MountainsSPIP pour comparer vitesse et résultats : bonne piste pour le traitement par lots.
+- **Haute** [Machine learning et viscoélasticité AFM](https://doi.org/10.1002/aisy.70674) : le ML appliqué à la caractérisation viscoélastique, ton sujet de recherche. Lis la méthode, contacte les auteurs si l'approche peut nourrir une fonctionnalité.
 
 # À garder en tête
 
-- [Pointes CD-AFM à apex réentrant](https://doi.org/10.1016/j.ultramic.2026.114469) (Ultramicroscopy) : la reconstruction de forme de pointe en CD-AFM reste une piste de fonctionnalité.
-- La « news » Park Systems de la semaine est une étude de marché openPR, sans intérêt réel.
+- [Rigidité et fluidité cellulaires](https://doi.org/10.64898/2026.11.30.770348) : cartographie simultanée à partir d'une indentation AFM standard (preprint bioRxiv), proche de tes modèles de contact.
+- Côté constructeurs, seulement des études de marché génériques (Bruker, Park Systems) : rien d'actionnable.
