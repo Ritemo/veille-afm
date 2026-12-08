@@ -1142,5 +1142,17 @@
   "donnees": "inconnu",
   "donnees_note": "Déclaration de disponibilité des données non vérifiée : la page de l'article n'était pas accessible lors de la rédaction.",
   "donnees_url": ""
+ },
+ "t:192fc0f6b0792050": {
+  "titre_fr": "Marché de la microscopie à effet tunnel : prévisions jusqu'en 2035, portées par la demande en métrologie des semi-conducteurs",
+  "resume": "Une étude de marché publiée par IndexBox annonce des prévisions pour le marché de la microscopie à effet tunnel (STM) jusqu'en 2035, en désignant la métrologie des semi-conducteurs comme principal moteur de croissance. L'article a été remonté par la veille sous l'étiquette Park Systems. La page source n'a pas pu être lue lors de cette veille : la fiche est rédigée à partir du seul titre, sans chiffres de marché ni liste d'acteurs.",
+  "points": [
+   "Source : IndexBox, étude de marché",
+   "Technique : microscopie à effet tunnel (STM)",
+   "Moteur annoncé : métrologie des semi-conducteurs"
+  ],
+  "acces": "inconnu",
+  "acces_note": "Article de presse en ligne, page inaccessible lors de la veille",
+  "pour_toi": "Signal de contexte : la métrologie semi-conducteurs reste le marché qui tire les microscopes à sonde locale, un argument pour soigner les fonctions de rugosité et de dimensions critiques de MountainsSPIP sur ce segment."
  }
 }
