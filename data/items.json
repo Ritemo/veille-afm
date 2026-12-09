@@ -1,5 +1,42 @@
 [
 {
+"cat": "litterature",
+"title": "Beyond the best fit: A physics-guided pipeline for reliable nanomechanical AFM mapping",
+"url": "https://doi.org/10.1557/s43579-026-01094-8",
+"date": "2026-12-07",
+"source": "OpenAlex",
+"authors": "Mathieu Cognard",
+"venue": "MRS Communications",
+"abstract": "",
+"doi": "10.1557/s43579-026-01094-8",
+"cited_by": 0,
+"group": "Courbes de force",
+"oa": false,
+"oa_url": "",
+"id": "doi:10.1557/s43579-026-01094-8",
+"score": 30,
+"tags": [
+"revue majeure"
+],
+"imp": 2,
+"pm": "Tendance scientifique sur une analyse couverte par Mountains : veille de fond utile.",
+"first_seen": "2026-12-09",
+"themes_sugg": [
+"courbes-force"
+],
+"contact": {
+"nom": "Mathieu Cognard",
+"orcid": "https://orcid.org/0009-0004-1111-7797",
+"institution": "Digital Surf",
+"certain": true
+},
+"contact_verif": "2026-12-09",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-09"
+},
+{
 "cat": "constructeurs",
 "title": "Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample",
 "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNNzQ4UEpFeXF6QzB0cnVRRFJvRXQ1TTRjU3M0bk02ZkN3R2xBLXp3QTI5UWtmVmREVVF2Y2RSVE9KTUxBbmhYZVliN21sNlFJNEdPLTZZLWRTanpKdllMVmw3TDJRTWh2THJONk54WjZxRnBMNmM4cU5GTVhzSnNVcV9kVWZEZkdRWjk0MUpoa2RzaTQ4azRoNXVmeWxHdklKTnJ5ZzBIRnVSOUdlWFVpSUYwWkM2dHkzcjZCOHZZZUJNcEdfOXhBaGw2OUFGZG9nODBFR2h3elJjekFaYkduMXZCZHFqQng4em10TEZraTZETDdsbFpmNUx2NkF1LS0wZWt3VjdTbEx4Qzl2RmJmMEFrTW51OW5KX2V1RVhLMlVxcFAxcXIwdVExYnBWMjJxcU9ZeFhra043MkxtUzdsWg?oc=5",
@@ -45,7 +82,9 @@
 "imp": 3,
 "pm": "Gwyddion utilisé sur une analyse que MountainsSPIP couvre : à comparer, argumentaire de remplacement.",
 "first_seen": "2026-12-08",
-"themes_sugg": [],
+"themes_sugg": [
+"clustering"
+],
 "contact_verif": "2026-12-08",
 "donnees": "inconnu",
 "donnees_note": "",
