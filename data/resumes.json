@@ -1154,5 +1154,32 @@
   "acces": "inconnu",
   "acces_note": "Article de presse en ligne, page inaccessible lors de la veille",
   "pour_toi": "Signal de contexte : la métrologie semi-conducteurs reste le marché qui tire les microscopes à sonde locale, un argument pour soigner les fonctions de rugosité et de dimensions critiques de MountainsSPIP sur ce segment."
+ },
+ "t:74c61203c7a43125": {
+  "titre_fr": "Park Systems lance VectorScan, qui étend l'AFM classique à la métrologie des flancs verticaux sur échantillons de la taille d'une plaquette",
+  "resume": "Park Systems annonce VectorScan, une solution présentée comme permettant à un AFM conventionnel de mesurer des flancs verticaux sur des échantillons de taille wafer. L'article de presse n'a pas pu être lu : cette fiche est rédigée uniquement à partir du titre. Aucun détail technique (principe de balayage, résolution, modèles compatibles) n'est donc disponible ici.",
+  "points": [
+   "Technique : métrologie de flancs verticaux par AFM",
+   "Échantillon : pièces de la taille d'une plaquette (wafer)",
+   "Résultat : annonce produit, détails non lus"
+  ],
+  "acces": "inconnu",
+  "acces_note": "Article de presse relayé par Google Actualités, non consulté.",
+  "pour_toi": "Les mesures de flancs (CD, rugosité de paroi) produisent des données 3D atypiques : vérifie que MountainsSPIP sait importer les fichiers VectorScan et propose les études de flanc dont les clients semi-conducteurs auront besoin."
+ },
+ "doi:10.21203/rs.3.rs-11776542/v1": {
+  "titre_fr": "Effet de la fumée de cigarette sur la stabilité de couleur et la rugosité de surface de crochets prothétiques en BioHPP et en biopolymère renforcé au graphène : étude in vitro",
+  "resume": "Cette étude in vitro compare deux matériaux de crochets esthétiques pour prothèses dentaires, le BioHPP et un biopolymère renforcé au graphène, après exposition à la fumée de cigarette. Vingt disques usinés en CAO/FAO (10 par matériau) ont été exposés via un dispositif à nébuliseur modifié. La couleur a été mesurée au spectrophotomètre (CIELAB) avant et après exposition, et la rugosité de surface calculée avec Gwyddion, avec des observations complémentaires au MEB. Le résumé disponible s'interrompt avant les résultats chiffrés.",
+  "points": [
+   "Technique : mesure de rugosité de surface, spectrophotométrie, MEB",
+   "Échantillon : 20 disques de BioHPP et de biopolymère au graphène",
+   "Logiciel : Gwyddion 2.60 pour Ra, Rt, Rz, Rk, Rpk, Rvk ; statistiques sous Excel 365"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Prépublication Research Square en libre accès.",
+  "pour_toi": "Cas typique de laboratoire dentaire qui calcule des paramètres de rugosité et la famille Rk avec Gwyddion puis Excel : bon argument pour MountainsSPIP (paramètres normés et rapport intégré), auteurs à contacter.",
+  "donnees": "inconnu",
+  "donnees_note": "Prépublication non consultée cette nuit, déclaration de disponibilité des données non vérifiée.",
+  "donnees_url": ""
  }
 }
