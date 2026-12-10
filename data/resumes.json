@@ -1181,5 +1181,20 @@
   "donnees": "inconnu",
   "donnees_note": "Prépublication non consultée cette nuit, déclaration de disponibilité des données non vérifiée.",
   "donnees_url": ""
+ },
+ "doi:10.1557/s43579-026-01094-8": {
+  "titre_fr": "Au-delà du meilleur ajustement : une chaîne de traitement guidée par la physique pour des cartographies nanomécaniques AFM fiables",
+  "resume": "Ton propre article, paru dans MRS Communications en décembre 2026. Aucun résumé n'était disponible et la page de l'éditeur n'a pas pu être consultée : cette fiche est rédigée à partir du titre seul. Le titre annonce une chaîne de traitement des courbes de force qui s'appuie sur des critères physiques, et pas seulement sur la qualité de l'ajustement, pour rendre les cartes de propriétés mécaniques AFM plus fiables.",
+  "points": [
+   "Technique : cartographie nanomécanique AFM à partir de courbes de force",
+   "Auteur : Mathieu Cognard (Digital Surf)",
+   "Revue : MRS Communications"
+  ],
+  "acces": "payant",
+  "acces_note": "Article payant chez l'éditeur (Springer, MRS Communications).",
+  "pour_toi": "Ta publication : à relayer (site Digital Surf, LinkedIn, newsletter) et à relier aux fonctions de courbes de force de MountainsSPIP comme référence méthodologique.",
+  "donnees": "inconnu",
+  "donnees_note": "Article payant non consulté cette nuit (accès web indisponible) : déclaration sur les données non vérifiée.",
+  "donnees_url": ""
  }
 }
