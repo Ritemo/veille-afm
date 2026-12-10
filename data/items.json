@@ -1,5 +1,40 @@
 [
 {
+"cat": "logiciels",
+"title": "Reaction-generated Zn3(OH)3–Cu interfaces for CO2 hydrogenation to methanol",
+"url": "https://doi.org/10.1038/s41586-026-11307-8",
+"date": "2026-12-09",
+"source": "OpenAlex",
+"authors": "Yunjian Ling, Wenjie Liao, Jun Cai, Wei-Peng Shao et al.",
+"venue": "Nature",
+"abstract": "Methanol synthesis through CO2 conversion (CO2 + 3H2 → CH3OH + H2O) offers a sustainable pathway for fuel production and chemical feedstock generation. Although Cu/ZnO/Al2O3 (CZA) catalysts are used industrially for methanol synthesis1, the valorization of CO2 is limited by the need to operate at elevated…",
+"doi": "10.1038/s41586-026-11307-8",
+"cited_by": 2,
+"group": "SPIP (ancien)",
+"oa": true,
+"oa_url": "https://www.researchsquare.com/article/rs-6622761/latest.pdf",
+"id": "doi:10.1038/s41586-026-11307-8",
+"score": 52,
+"tags": [
+"revue majeure"
+],
+"imp": 3,
+"pm": "Utilisateur de l'ancien SPIP : cible de migration vers MountainsSPIP, contact ou argumentaire de mise à jour.",
+"first_seen": "2026-12-10",
+"themes_sugg": [],
+"contact": {
+"nom": "Zhi Liu",
+"orcid": "https://orcid.org/0000-0002-8973-6561",
+"institution": "ShanghaiTech University",
+"certain": true
+},
+"contact_verif": "2026-12-10",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-10"
+},
+{
 "cat": "litterature",
 "title": "Beyond the best fit: A physics-guided pipeline for reliable nanomechanical AFM mapping",
 "url": "https://doi.org/10.1557/s43579-026-01094-8",
