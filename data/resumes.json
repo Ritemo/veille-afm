@@ -1196,5 +1196,21 @@
   "donnees": "inconnu",
   "donnees_note": "Article payant non consulté cette nuit (accès web indisponible) : déclaration sur les données non vérifiée.",
   "donnees_url": ""
+ },
+ "doi:10.1038/s41586-026-11307-8": {
+  "titre_fr": "Interfaces Zn3(OH)3–Cu formées en cours de réaction pour l'hydrogénation du CO2 en méthanol",
+  "resume": "Les auteurs obtiennent du méthanol à partir de CO2 et d'hydrogène avec une sélectivité de 100 % à 473 K sur des alliages cuivre-zinc, en dosant précisément l'eau dans le mélange gazeux. Ils suivent la surface par microscopie à sonde locale, de l'ultravide jusqu'à 5 bar, et appuient leurs observations par des calculs DFT. Ils visualisent ainsi des complexes mobiles Zn3(OH)3 qui se forment sous H2O/H2 et changent de structure selon les intermédiaires de réaction. La coopération entre sites Cu et Zn à cette interface explique la conversion complète du CO2 en méthanol.",
+  "points": [
+   "Technique : microscopie à sonde locale (SPM) de l'ultravide jusqu'à 5 bar, complétée par la DFT",
+   "Échantillon : alliages CuZn sous mélanges CO2, H2 et eau",
+   "Résultat : 100 % de sélectivité en méthanol et 1,17 molécule par site et par seconde à 473 K",
+   "Logiciel : aucun logiciel d'analyse cité dans le résumé"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Prépublication en libre accès sur Research Square (article final chez Nature)",
+  "pour_toi": "Équipe de ShanghaiTech (contact Zhi Liu) repérée comme utilisatrice de l'ancien SPIP : bonne cible pour proposer la migration vers MountainsSPIP, avec un argumentaire sur le traitement d'images SPM sous pression et en conditions operando.",
+  "donnees": "inconnu",
+  "donnees_note": "Article non consulté cette nuit (site inaccessible depuis le robot) : déclaration de disponibilité des données non vérifiée.",
+  "donnees_url": ""
  }
 }
