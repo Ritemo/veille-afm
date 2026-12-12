@@ -362,9 +362,9 @@
   "acces": "gratuit",
   "acces_note": "Article en accès libre (Europe PMC)",
   "pour_toi": "Publication Nature d'un institut Max Planck (Mayence) qui analyse ses images AFM sous NanoScope Analysis : exemple de dépendance à Bruker à cibler avec MountainsSPIP multi-constructeurs.",
-  "donnees": "demande",
-  "donnees_note": "Sur demande aux auteurs (déclaration de l'article)",
-  "donnees_url": ""
+  "donnees": "libres",
+  "donnees_note": "Jeu de données public sur Worldwide Protein Data Bank",
+  "donnees_url": "https://doi.org/10.2210/pdb9h7u/pdb"
  },
  "t:42b57e9740bdf768": {
   "titre_fr": "TopoStats v2.4.2",
@@ -945,8 +945,8 @@
   "acces": "gratuit",
   "acces_note": "Article en accès libre chez l'éditeur (Nanoscale)",
   "pour_toi": "Exemple de corrélation topographie AFM et contraste s-SNOM sur polymères : à garder en tête pour la superposition multicanal et la cartographie de phases dans MountainsSPIP.",
-  "donnees": "inconnu",
-  "donnees_note": "Article non consulté cette nuit (site inaccessible depuis le robot) : déclaration de données à vérifier.",
+  "donnees": "annexes",
+  "donnees_note": "Dans l'article ou ses fichiers supplémentaires",
   "donnees_url": ""
  },
  "doi:10.48550/arxiv.2611.26735": {
