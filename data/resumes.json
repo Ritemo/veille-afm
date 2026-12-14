@@ -1212,5 +1212,20 @@
   "donnees": "inconnu",
   "donnees_note": "Article non consulté cette nuit (site inaccessible depuis le robot) : déclaration de disponibilité des données non vérifiée.",
   "donnees_url": ""
+ },
+ "hf:Aneurologic/afm-juri-lite-32m-decision-index-0.3-run": {
+  "titre_fr": "Jeu de données : exécution publique du modèle AFM Juri Lite 32M sur le banc Decision Index 0.3",
+  "resume": "Ce jeu de données publié sur Hugging Face contient les résultats complets d'un modèle d'intelligence artificielle appelé « AFM Juri Lite 32M », passé dans le kit d'évaluation Decision Index (édition 0.3). Le calcul a tourné sur une carte graphique NVIDIA L40S. Malgré son nom, il ne s'agit pas de microscopie à force atomique : « AFM » désigne ici le nom du modèle, sans lien avec les images ou courbes de force.",
+  "points": [
+   "Nature : résultats d'évaluation d'un modèle d'IA, pas des mesures AFM",
+   "Matériel : une carte graphique NVIDIA L40S, calcul en fp32",
+   "Résultat : exécution déclarée complète sur le banc Decision Index 0.3"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Jeu de données public sur Hugging Face.",
+  "pour_toi": "Faux positif lié au sigle « AFM » : rien à tester dans MountainsSPIP, et un filtre sur ce type de jeux de données Hugging Face éviterait qu'il remonte à nouveau.",
+  "donnees": "libres",
+  "donnees_note": "Jeu de données public sur Hugging Face.",
+  "donnees_url": "https://huggingface.co/datasets/Aneurologic/afm-juri-lite-32m-decision-index-0.3-run"
  }
 }
