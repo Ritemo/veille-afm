@@ -1,6 +1,30 @@
 [
 {
 "cat": "constructeurs",
+"title": "Park Systems Extends AFM Capabilities to Vertical Sidewall Measurement",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGQ0TXFFUjlhbTZmNEdURm1hWVlvdDVjU0RBSTlDeFI2d0Z0dkZLa1M1ZjlmWENZY1R6YmZNVVpDTVZWZjBLWnE5OEdjNkR4ZERCZGtZYk0yak1rbFR0NWNHLVBjZHgtRkluTDBrbDlLaE5Ga3ZPVk90dmpfa1d0MG9sYmh4bG9jUmpiR1dhVE5tZXdjMlVfNw?oc=5",
+"date": "2026-12-16",
+"source": "Google Actualités",
+"authors": "",
+"venue": "Metrology and Quality News",
+"abstract": "",
+"doi": "",
+"cited_by": 0,
+"group": "Park Systems",
+"oa": true,
+"oa_url": "",
+"id": "t:cba52144e64335a1",
+"score": 30,
+"tags": [],
+"imp": 2,
+"pm": "Actualité Park Systems : contexte marché.",
+"first_seen": "2026-12-16",
+"themes_sugg": [
+"cd"
+]
+},
+{
+"cat": "constructeurs",
 "title": "Bruker launches multimodal imaging platform to advance 3D research of organoids and complex tissues",
 "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNVZ5UjJ4MlZscUFLLV81TUJ4cVFrdXdRdDNrN3NST3BiYm00bUphVUllYVNuRlgyU3dtYWxVUmd5elFxRTVTQ3JuUmJzNEdzSm1JNmNFa29kQVdxcURFVnY3MS01aXo2V3A1QVVfeFNtV01WSTNDUzM1eDdpZUV1ZTNqRE5rQlRZbDVtRDBfUnQwUHlyV0t4aU1DN0h6TmtqYllPdEtiYVV4bF9qbERCZU4zdk5TZ1BaN2NTOWpJc1JhMEsyQTRWLWxoZk5tOEdCSHc4Rkd2c2ZPdjhyUXBMaA?oc=5",
 "date": "2026-12-15",
@@ -48,18 +72,18 @@
 {
 "cat": "litterature",
 "title": "Electrostatically Stabilized Cavity-Induced Ferroelectricity",
-"url": "https://arxiv.org/abs/2612.19695",
+"url": "https://doi.org/10.48550/arxiv.2612.19695",
 "date": "2026-12-12",
 "source": "OpenAlex",
 "authors": "Abhishek Halder, Mohit Tanwani, Kartick Biswas, Sadanand Powar et al.",
 "venue": "arXiv",
 "abstract": "Electromagnetic resonances control collective states of matter, yet their role in ferroelectricity remains unclear. We demonstrate room-temperature polarization switching in quantum-paraelectric SrTiO3 (STO) thin films ultrastrongly coupled to terahertz split-ring metamaterial cavities. Piezoresponse force microscopy…",
-"doi": "",
+"doi": "10.48550/arxiv.2612.19695",
 "cited_by": 0,
 "group": "Résonance de contact",
 "oa": true,
 "oa_url": "https://arxiv.org/pdf/2612.19695",
-"id": "t:b0b34d8a12db4568",
+"id": "doi:10.48550/arxiv.2612.19695",
 "score": 20,
 "tags": [],
 "imp": 2,
@@ -70,11 +94,17 @@
 "iv",
 "spectral"
 ],
-"contact_verif": "2026-12-15",
+"contact": {
+"nom": "Manukumara Manjappa",
+"orcid": "https://orcid.org/0000-0003-3964-1721",
+"institution": "Indian Institute of Science Bangalore",
+"certain": false
+},
+"contact_verif": "2026-12-16",
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-15"
+"donnees_verif": "2026-12-16"
 },
 {
 "cat": "litterature",
@@ -477,7 +507,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-01"
+"donnees_verif": "2026-12-16"
 },
 {
 "cat": "constructeurs",
@@ -852,7 +882,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-01"
+"donnees_verif": "2026-12-16"
 },
 {
 "cat": "constructeurs",

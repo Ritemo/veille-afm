@@ -1,7 +1,11 @@
 {
- "maj": "2026-12-15T20:28+00:00",
+ "maj": "2026-12-16T12:32+00:00",
  "version_requetes": 5,
- "nouveaux": 118,
- "total": 88,
- "erreurs": []
+ "nouveaux": 106,
+ "total": 89,
+ "erreurs": [
+  "Europe PMC Mountains : HTTP Error 503: Service Temporarily Unavailable",
+  "Europe PMC SPIP (ancien) : HTTP Error 503: Service Temporarily Unavailable",
+  "Annonces Nanosurf Studio : HTTP Error 429: Too Many Requests"
+ ]
 }
