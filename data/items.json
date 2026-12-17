@@ -391,7 +391,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02"
+"donnees_verif": "2026-12-17"
 },
 {
 "cat": "litterature",
@@ -429,7 +429,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02"
+"donnees_verif": "2026-12-17"
 },
 {
 "cat": "sorties",
@@ -1579,7 +1579,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [],
 "contact": {
 "nom": "Sujit Das",
@@ -1740,7 +1740,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "courbes-force"
 ],
@@ -1775,7 +1775,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [],
 "contact": {
 "nom": "Alexander S. Parker",
@@ -1807,7 +1807,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "particules"
 ],
@@ -1843,7 +1843,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "spectral",
 "afm-ir"
@@ -1879,7 +1879,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "spectral"
 ],
@@ -1913,7 +1913,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [],
 "contact": {
 "nom": "Khalid Thamer Althagafy",
@@ -1944,7 +1944,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "spectral"
 ],
@@ -1979,7 +1979,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [],
 "contact": {
 "nom": "Kazukuni Tahara",
@@ -2013,7 +2013,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "clustering"
 ],
@@ -2048,7 +2048,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [],
 "contact": {
 "nom": "Chandra Sekhar Rakurty",
@@ -2080,7 +2080,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [],
 "contact": {
 "nom": "Özge Sağlam",
@@ -2150,7 +2150,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "courbes-force",
 "clustering",
@@ -2228,7 +2228,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "courbes-force"
 ],
@@ -2319,7 +2319,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [],
 "contact": {
 "nom": "Noriyuki Kodera",
@@ -2386,7 +2386,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [],
 "contact": {
 "nom": "Rupali Agnihotri",
@@ -2418,10 +2418,10 @@
 "first_seen": "2026-10-31",
 "oa": true,
 "oa_url": "https://www.nature.com/articles/s41467-026-78049-z_reference.pdf",
-"donnees": "demande",
-"donnees_note": "Sur demande aux auteurs (déclaration de l'article)",
+"donnees": "inconnu",
+"donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "iv"
 ],
@@ -2521,7 +2521,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "particules"
 ],
@@ -2558,7 +2558,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "courbes-force"
 ],
@@ -2590,10 +2590,10 @@
 "first_seen": "2026-10-31",
 "oa": true,
 "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.75372",
-"donnees": "demande",
-"donnees_note": "Sur demande aux auteurs (déclaration de l'article)",
+"donnees": "inconnu",
+"donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [],
 "contact": {
 "nom": "Jan Schultheiß",
@@ -2628,7 +2628,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "spectral",
 "cd"
@@ -2666,7 +2666,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "iv"
 ],
@@ -2703,7 +2703,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "cd"
 ],
@@ -2800,7 +2800,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-02",
+"donnees_verif": "2026-12-17",
 "themes_sugg": [
 "courbes-force"
 ],
