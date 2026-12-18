@@ -1,12 +1,7 @@
 {
- "maj": "2026-12-17T07:29+00:00",
+ "maj": "2026-12-18T06:43+00:00",
  "version_requetes": 5,
- "nouveaux": 99,
- "total": 89,
- "erreurs": [
-  "Europe PMC Mountains : HTTP Error 503: ",
-  "Europe PMC SPIP (ancien) : HTTP Error 503: ",
-  "Europe PMC Gwyddion : HTTP Error 503: ",
-  "Europe PMC NanoScope Analysis : HTTP Error 503: "
- ]
+ "nouveaux": 108,
+ "total": 92,
+ "erreurs": []
 }
