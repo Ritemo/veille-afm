@@ -1279,5 +1279,43 @@
   "donnees": "inconnu",
   "donnees_note": "Article non consultable cette nuit, déclaration de disponibilité des données non vérifiée.",
   "donnees_url": ""
+ },
+ "t:2ff6b9d5de30e064": {
+  "titre_fr": "Mouillage anisotrope sur surfaces plissées uniaxiales : déformation des gouttes en fonction de la rugosité et de la mouillabilité intrinsèque du liquide",
+  "resume": "Les auteurs étudient comment la topographie d'une surface et la mouillabilité d'un liquide déterminent la forme allongée des gouttes et leur tendance à glisser. Ils utilisent des motifs de plis unidirectionnels de rugosité de Wenzel comprise entre 1 et 1,19, et testent de nombreux liquides simples et solutions de tensioactifs dans plus de 100 expériences. En introduisant une énergie libre d'excès qui traduit la résistance à l'étalement, ils obtiennent une loi d'échelle simple reliant l'anisotropie de la goutte à la rugosité, avec un écart qui reste modeste, de l'ordre de 10 % au plus. Plus la goutte est anisotrope, plus elle glisse facilement.",
+  "points": [
+   "Technique : surfaces plissées uniaxiales (1D), mesures d'angle de contact et de forme de gouttes",
+   "Échantillon : liquides de tension superficielle 22 à 73 mN/m, angles de contact 10 à 120°",
+   "Logiciel : Gwyddion (repéré par la veille), probablement pour la rugosité des plis",
+   "Résultat : loi d'échelle simple entre anisotropie de la goutte et rugosité de Wenzel"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Prépublication arXiv en libre accès.",
+  "pour_toi": "Équipe de Cabral (Imperial College) qui calcule une rugosité de Wenzel de plis avec Gwyddion : bon exemple pour montrer le rapport de surface développée et l'analyse de motifs périodiques de MountainsSPIP, voire contact à prendre.",
+  "donnees": "inconnu",
+  "donnees_note": "Prépublication non consultée cette nuit (accès web indisponible) : déclaration sur les données non vérifiée.",
+  "donnees_url": ""
+ },
+ "t:baa57a4307c0c04a": {
+  "titre_fr": "Webinaire gratuit sur les avancées de la microscopie à conductance ionique (SICM) à l'échelle nanométrique",
+  "resume": "Annonce parue sur AZoM d'un webinaire gratuit consacré aux progrès de la microscopie à conductance ionique à balayage (SICM) à l'échelle nanométrique, rattachée à Park Systems par la veille. La page n'a pas pu être consultée cette nuit : la fiche est rédigée à partir du seul titre, sans date ni intervenants confirmés.",
+  "points": [
+   "Technique : microscopie à conductance ionique à balayage (SICM)",
+   "Source : AZoM, 16 décembre 2026"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Annonce publique d'un webinaire gratuit (page non consultée cette nuit).",
+  "pour_toi": "Park Systems pousse le SICM : vérifier que MountainsSPIP importe bien ses fichiers SICM et suivre le webinaire pour repérer les besoins d'analyse mis en avant."
+ },
+ "t:04dabe58a15493cf": {
+  "titre_fr": "Le marché des microscopes à force atomique devrait atteindre 979,01 millions de dollars",
+  "resume": "Communiqué openPR annonçant une étude de marché selon laquelle le marché mondial des microscopes à force atomique atteindrait 979,01 millions de dollars. La page n'a pas pu être consultée cette nuit : l'horizon, le taux de croissance et les acteurs cités ne sont pas connus, la fiche repose sur le titre.",
+  "points": [
+   "Source : openPR.com, 17 décembre 2026",
+   "Chiffre : marché AFM estimé à 979,01 millions de dollars (selon le titre)"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Communiqué public (page non consultée cette nuit).",
+  "pour_toi": "Ordre de grandeur utile pour dimensionner le marché adressable de MountainsSPIP, à prendre avec prudence car ces communiqués de cabinets d'études sont peu fiables."
  }
 }
