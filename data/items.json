@@ -2,29 +2,35 @@
 {
 "cat": "logiciels",
 "title": "Anisotropic wetting on uniaxial wrinkled surfaces: drop deformation scaling with roughness and intrinsic fluid wettability",
-"url": "https://arxiv.org/abs/2612.25408",
+"url": "https://doi.org/10.48550/arxiv.2612.25408",
 "date": "2026-12-15",
 "source": "OpenAlex",
 "authors": "Hisay Lama, Luis M. G. Torquato, João T. Cabral",
 "venue": "arXiv",
 "abstract": "We investigate the combined roles of surface topography and fluid wettability on droplet footprint anisotropy and sliding propensity. Employing uniaxial (1D) wrinkling patterns yielding Wenzel roughness $r \\simeq$ 1-1.19, we map the behaviour of a wide range of simple fluids and surfactant solutions, spanning surface…",
-"doi": "",
+"doi": "10.48550/arxiv.2612.25408",
 "cited_by": 0,
 "group": "Gwyddion",
 "oa": true,
 "oa_url": "https://arxiv.org/pdf/2612.25408",
-"id": "t:2ff6b9d5de30e064",
+"id": "doi:10.48550/arxiv.2612.25408",
 "score": 40,
 "tags": [],
 "imp": 3,
 "pm": "Gwyddion utilisé sur une analyse que MountainsSPIP couvre : à comparer, argumentaire de remplacement.",
 "first_seen": "2026-12-18",
 "themes_sugg": [],
-"contact_verif": "2026-12-18",
+"contact": {
+"nom": "João T. Cabral",
+"orcid": "https://orcid.org/0000-0002-2590-225X",
+"institution": "Imperial College London",
+"certain": false
+},
+"contact_verif": "2026-12-19",
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-18"
+"donnees_verif": "2026-12-19"
 },
 {
 "cat": "constructeurs",
@@ -425,7 +431,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-04"
+"donnees_verif": "2026-12-19"
 },
 {
 "cat": "litterature",
