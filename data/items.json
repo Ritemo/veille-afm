@@ -1,6 +1,41 @@
 [
 {
 "cat": "logiciels",
+"title": "The Effects of Different Oral Prophylaxis Powders on Various Restorative Materials",
+"url": "https://doi.org/10.3390/ma19245403",
+"date": "2026-12-17",
+"source": "OpenAlex",
+"authors": "Kübra Nur Demir, Fırat Mavi, Murat Türkün",
+"venue": "Materials",
+"abstract": "This in vitro study evaluated surface roughness (ΔRa and ΔRz) and gloss (ΔGU) changes following air polishing on restorative materials with different initial finishes and sound human incisor enamel. Restorative specimens (n = 180; composite resin discs, rectangular glass-ceramics, and zirconia discs) and separate…",
+"doi": "10.3390/ma19245403",
+"cited_by": 0,
+"group": "NanoScope Analysis",
+"oa": true,
+"oa_url": "https://www.mdpi.com/1996-1944/19/24/5403/pdf",
+"id": "doi:10.3390/ma19245403",
+"score": 40,
+"tags": [],
+"imp": 3,
+"pm": "NanoScope Analysis utilisé sur une analyse que MountainsSPIP couvre : à comparer, argumentaire de remplacement.",
+"first_seen": "2026-12-20",
+"themes_sugg": [
+"clustering"
+],
+"contact": {
+"nom": "Murat Türkün",
+"orcid": "https://orcid.org/0000-0003-1406-7110",
+"institution": "Ege University",
+"certain": true
+},
+"contact_verif": "2026-12-20",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-20"
+},
+{
+"cat": "logiciels",
 "title": "Anisotropic wetting on uniaxial wrinkled surfaces: drop deformation scaling with roughness and intrinsic fluid wettability",
 "url": "https://doi.org/10.48550/arxiv.2612.25408",
 "date": "2026-12-15",
@@ -395,7 +430,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-05"
+"donnees_verif": "2026-12-20"
 },
 {
 "cat": "litterature",
@@ -922,7 +957,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-05"
+"donnees_verif": "2026-12-20"
 },
 {
 "cat": "litterature",
