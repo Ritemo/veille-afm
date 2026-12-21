@@ -1,5 +1,32 @@
 [
 {
+"cat": "litterature",
+"title": "Jeu de données : frontierphysics-alt-afm-oxide-growth-identifiability",
+"url": "https://huggingface.co/datasets/MingxiangLi/frontierphysics-alt-afm-oxide-growth-identifiability",
+"date": "2026-12-21",
+"source": "Hugging Face",
+"authors": "MingxiangLi",
+"venue": "Hugging Face (MingxiangLi/frontierphysics-alt-afm-oxide-growth-identifiability)",
+"abstract": "氧化物生长可辨识性 Scientific inputs for task AI_afm-oxide-growth-identifiability in FrontierPhysics Alternative. For agent evaluation. Selected numeric tables and scans, reindexed and converted from the public workbook. This release contains the task-specific scientific inputs. Files Al2O3_100.npz (208,472 bytes)…",
+"doi": "",
+"cited_by": 0,
+"group": "Jeu de données",
+"oa": true,
+"oa_url": "https://huggingface.co/datasets/MingxiangLi/frontierphysics-alt-afm-oxide-growth-identifiability",
+"id": "hf:MingxiangLi/frontierphysics-alt-afm-oxide-growth-identifiability",
+"donnees": "libres",
+"donnees_note": "Jeu de données public sur Hugging Face.",
+"donnees_url": "https://huggingface.co/datasets/MingxiangLi/frontierphysics-alt-afm-oxide-growth-identifiability",
+"donnees_verif": "2026-12-21",
+"score": 20,
+"tags": [],
+"imp": 3,
+"pm": "Jeu de données AFM ouvert : à télécharger pour tester l'import et les analyses de MountainsSPIP.",
+"first_seen": "2026-12-21",
+"themes_sugg": [],
+"contact_verif": "2026-12-21"
+},
+{
 "cat": "logiciels",
 "title": "The Effects of Different Oral Prophylaxis Powders on Various Restorative Materials",
 "url": "https://doi.org/10.3390/ma19245403",
@@ -1574,7 +1601,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-06"
+"donnees_verif": "2026-12-21"
 },
 {
 "cat": "constructeurs",
