@@ -1333,5 +1333,20 @@
   "donnees": "inconnu",
   "donnees_note": "Page de l'article inaccessible cette nuit, déclaration de disponibilité des données non vérifiée.",
   "donnees_url": ""
+ },
+ "hf:MingxiangLi/frontierphysics-alt-afm-oxide-growth-identifiability": {
+  "titre_fr": "Jeu de données : identifiabilité de la croissance d'oxyde observée par AFM (FrontierPhysics Alternative)",
+  "resume": "Ce jeu de données public, déposé sur Hugging Face, rassemble les entrées scientifiques d'une tâche du banc d'essai FrontierPhysics Alternative, conçu pour évaluer des agents d'IA. Il porte sur l'identifiabilité de la croissance d'une couche d'oxyde suivie par AFM. Les tableaux numériques et les images ont été réindexés et convertis depuis un classeur public d'origine. Les fichiers sont au format NumPy (.npz), par exemple des séries Al2O3 à 25, 100, 150 et 200, avec des fichiers auxiliaires.",
+  "points": [
+   "Échantillon : couches d'oxyde d'aluminium (Al2O3), plusieurs conditions",
+   "Format : fichiers NumPy .npz (environ 200 ko chacun)",
+   "Usage : évaluation d'agents d'IA sur une tâche de physique AFM"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Jeu de données en libre accès sur Hugging Face.",
+  "pour_toi": "Bon cas de test pour vérifier si MountainsSPIP sait importer des images AFM stockées en .npz, un format de plus en plus courant dans les jeux de données pour l'IA.",
+  "donnees": "libres",
+  "donnees_note": "Jeu de données public sur Hugging Face.",
+  "donnees_url": "https://huggingface.co/datasets/MingxiangLi/frontierphysics-alt-afm-oxide-growth-identifiability"
  }
 }
