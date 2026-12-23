@@ -1,7 +1,10 @@
 {
- "maj": "2026-12-22T07:39+00:00",
+ "maj": "2026-12-23T07:23+00:00",
  "version_requetes": 5,
- "nouveaux": 110,
- "total": 94,
- "erreurs": []
+ "nouveaux": 107,
+ "total": 95,
+ "erreurs": [
+  "OpenAlex Mountains : HTTP Error 429: Too Many Requests",
+  "OpenAlex AFM-IR / nanoIR : HTTP Error 429: Too Many Requests"
+ ]
 }

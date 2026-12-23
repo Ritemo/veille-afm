@@ -1,6 +1,41 @@
 [
 {
 "cat": "litterature",
+"title": "Transient elasticity of TPX2 condensates reinforces microtubules against local buckling",
+"url": "https://doi.org/10.64898/2026.12.18.775353",
+"date": "2026-12-20",
+"source": "OpenAlex",
+"authors": "S. Kumar Keshava, J. Pedro de Souza, Jodi S. Kraus, Howard A. Stone et al.",
+"venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+"abstract": "Cytoskeletal structures such as the spindle must bear physical loads, even while reorganizing dynamically. Several proteins that make up the spindle are known to phase separate into biomolecular condensates---viscoelastic materials that can respond elastically to rapid deformation but flow over longer times. Among…",
+"doi": "10.64898/2026.12.18.775353",
+"cited_by": 0,
+"group": "Courbes de force",
+"oa": true,
+"oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/20/2026.12.18.775353.full.pdf",
+"id": "doi:10.64898/2026.12.18.775353",
+"score": 20,
+"tags": [],
+"imp": 2,
+"pm": "Tendance scientifique sur une analyse couverte par Mountains : veille de fond utile.",
+"first_seen": "2026-12-23",
+"themes_sugg": [
+"ndma"
+],
+"contact": {
+"nom": "Joshua W. Shaevitz",
+"orcid": "https://orcid.org/0000-0001-8809-4723",
+"institution": "Princeton University",
+"certain": true
+},
+"contact_verif": "2026-12-23",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-23"
+},
+{
+"cat": "litterature",
 "title": "Jeu de données : frontierphysics-alt-afm-oxide-growth-identifiability",
 "url": "https://huggingface.co/datasets/MingxiangLi/frontierphysics-alt-afm-oxide-growth-identifiability",
 "date": "2026-12-21",
@@ -397,7 +432,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-08"
+"donnees_verif": "2026-12-23"
 },
 {
 "cat": "constructeurs",
