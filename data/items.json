@@ -377,7 +377,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-09"
+"donnees_verif": "2026-12-24"
 },
 {
 "cat": "constructeurs",
@@ -2301,6 +2301,41 @@
 },
 {
 "cat": "logiciels",
+"title": "UMEX Viewer – Software Suite for High-Speed AFM Data Analysis and Its Applications",
+"url": "https://doi.org/10.1016/j.ultramic.2026.114488",
+"date": "2026-12-15",
+"source": "OpenAlex",
+"authors": "Kenichi Umeda, Takahiro Watanabe‐Nakayama, Yasuto Murayama, Hirofumi Toda et al.",
+"venue": "Ultramicroscopy",
+"abstract": "",
+"doi": "10.1016/j.ultramic.2026.114488",
+"cited_by": 1,
+"group": "SPIP (ancien)",
+"oa": true,
+"oa_url": "https://arxiv.org/pdf/2608.22343",
+"id": "doi:10.1016/j.ultramic.2026.114488",
+"score": 52,
+"tags": [
+"revue majeure"
+],
+"imp": 3,
+"pm": "Utilisateur de l'ancien SPIP : cible de migration vers MountainsSPIP, contact ou argumentaire de mise à jour.",
+"first_seen": "2026-10-31",
+"themes_sugg": [],
+"contact": {
+"nom": "Kenichi Umeda",
+"orcid": "https://orcid.org/0000-0002-3650-3828",
+"institution": "Kanazawa University",
+"certain": true
+},
+"contact_verif": "2026-12-24",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-24"
+},
+{
+"cat": "logiciels",
 "title": "A U-Net-based approach for automated segmentation of scanning artifacts in multi-modal cellular AFM images",
 "url": "https://doi.org/10.1088/1402-4896/aea370",
 "date": "2026-09-07",
@@ -2466,39 +2501,6 @@
 "nom": "M. N. Satyanarayan",
 "orcid": "https://orcid.org/0000-0003-3917-5249",
 "institution": "National Institute of Technology Karnataka",
-"certain": false
-},
-"contact_verif": "2026-11-02"
-},
-{
-"cat": "logiciels",
-"title": "UMEX Viewer - Software Suite for High-Speed AFM Data Analysis and Its Applications",
-"url": "https://doi.org/10.48550/arxiv.2608.22343",
-"date": "2026-08-23",
-"source": "OpenAlex",
-"authors": "Kenichi Umeda, Takahiro Watanabe‐Nakayama, Yasuto Murayama, Hiroki Konno et al.",
-"venue": "arXiv (Cornell University)",
-"abstract": "Recent technical advances in atomic force microscopy (AFM) have led to the development of high-speed AFM (HS-AFM), which enables video-rate imaging and direct visualization of the nanoscale dynamics of biomolecules functioning in solution. Because HS-AFM rapidly generates large datasets, dedicated software is…",
-"doi": "10.48550/arxiv.2608.22343",
-"cited_by": 1,
-"group": "SPIP (ancien)",
-"id": "doi:10.48550/arxiv.2608.22343",
-"score": 42,
-"tags": [],
-"imp": 3,
-"pm": "Utilisateur de l'ancien SPIP : cible de migration vers MountainsSPIP, contact ou argumentaire de mise à jour.",
-"first_seen": "2026-10-31",
-"oa": true,
-"oa_url": "https://arxiv.org/pdf/2608.22343",
-"donnees": "inconnu",
-"donnees_note": "",
-"donnees_url": "",
-"donnees_verif": "2026-12-17",
-"themes_sugg": [],
-"contact": {
-"nom": "Noriyuki Kodera",
-"orcid": "https://orcid.org/0000-0003-4880-8423",
-"institution": "Kanazawa University",
 "certain": false
 },
 "contact_verif": "2026-11-02"
