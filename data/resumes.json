@@ -1348,5 +1348,21 @@
   "donnees": "libres",
   "donnees_note": "Jeu de données public sur Hugging Face.",
   "donnees_url": "https://huggingface.co/datasets/MingxiangLi/frontierphysics-alt-afm-oxide-growth-identifiability"
+ },
+ "doi:10.64898/2026.12.18.775353": {
+  "titre_fr": "L'élasticité transitoire des condensats de TPX2 renforce les microtubules contre le flambage local",
+  "resume": "Les auteurs se demandent si le revêtement de protéine TPX2, un condensat visqueux qui recouvre les microtubules pendant l'assemblage du fuseau, peut aussi les protéger mécaniquement. Ils sondent des microtubules nus et revêtus par indentation locale en microscopie à force atomique. Un revêtement fin n'a presque pas d'effet, mais un revêtement plus épais que la paroi du microtubule, bien que beaucoup plus mou, double presque la force nécessaire pour faire flamber la coque. Ce revêtement répond de façon élastique à une charge rapide puis relaxe les contraintes en quelques dizaines de secondes, ce que reproduit un modèle de mécanique des coques.",
+  "points": [
+   "Technique : indentation AFM locale sous charge rapide, avec mesure de la relaxation des contraintes",
+   "Échantillon : microtubules revêtus de condensats de TPX2, d'épaisseurs différentes",
+   "Résultat : force de flambage local presque doublée avec un revêtement épais, relaxation en quelques dizaines de secondes",
+   "Modèle : loi d'échelle de mécanique des coques, avec des paramètres mesurés séparément"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Prépublication bioRxiv en libre accès.",
+  "pour_toi": "Cas typique de courbes de force sur un objet biologique viscoélastique (force de flambage plus relaxation dans le temps) : bon exemple pour vérifier que MountainsSPIP sait détecter un événement de rupture sur une courbe et ajuster une relaxation, et piste de contact académique à Princeton (groupe Shaevitz).",
+  "donnees": "inconnu",
+  "donnees_note": "Prépublication non consultée cette nuit (accès web indisponible) : déclaration de disponibilité des données non vérifiée.",
+  "donnees_url": ""
  }
 }
