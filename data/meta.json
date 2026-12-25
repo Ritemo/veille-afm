@@ -1,9 +1,15 @@
 {
- "maj": "2026-12-24T07:32+00:00",
+ "maj": "2026-12-25T07:45+00:00",
  "version_requetes": 5,
- "nouveaux": 109,
- "total": 95,
+ "nouveaux": 13,
+ "total": 96,
  "erreurs": [
-  "OpenAlex Mountains : HTTP Error 429: Too Many Requests"
+  "OpenAlex Mountains : HTTP Error 429: Too Many Requests",
+  "OpenAlex Gwyddion : HTTP Error 429: Too Many Requests",
+  "OpenAlex NanoScope Analysis : HTTP Error 429: Too Many Requests",
+  "OpenAlex nanoDMA / viscoélasticité : HTTP Error 429: Too Many Requests",
+  "OpenAlex AFM-IR / nanoIR : HTTP Error 429: Too Many Requests",
+  "OpenAlex Champ proche (s-SNOM, TERS) : HTTP Error 429: Too Many Requests",
+  "OpenAlex Machine learning et AFM : HTTP Error 429: Too Many Requests"
  ]
 }
