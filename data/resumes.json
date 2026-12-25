@@ -56,21 +56,6 @@
   "donnees_note": "Article non consulté lors de cette veille (accès web indisponible) : déclaration de données à vérifier.",
   "donnees_url": ""
  },
- "doi:10.48550/arxiv.2608.22343": {
-  "titre_fr": "UMEX Viewer : suite logicielle d'analyse des données d'AFM haute vitesse et ses applications",
-  "resume": "L'AFM haute vitesse permet de filmer à cadence vidéo la dynamique de biomolécules en solution, mais génère rapidement de très gros volumes de données. Les auteurs présentent UMEX Viewer, une suite logicielle dédiée au traitement et à l'analyse de ces données. L'article décrit l'outil et plusieurs exemples d'applications.",
-  "points": [
-   "Technique : AFM haute vitesse (HS-AFM)",
-   "Échantillon : biomolécules en solution",
-   "Logiciel : UMEX Viewer ; ancien SPIP mentionné"
-  ],
-  "acces": "gratuit",
-  "acces_note": "Prépublication arXiv en libre accès",
-  "pour_toi": "Nouveau logiciel gratuit concurrent sur le créneau HS-AFM : comparer ses fonctions (suivi, filtrage, export vidéo) à MountainsSPIP et vérifier la lecture des formats HS-AFM japonais.",
-  "donnees": "inconnu",
-  "donnees_note": "Article non consulté lors de cette veille (accès web indisponible) : déclaration de données à vérifier.",
-  "donnees_url": ""
- },
  "doi:10.5281/zenodo.23645546": {
   "titre_fr": "Microscopie à force atomique de films hôtes S1, S3 et S4",
   "resume": "Jeu de données contenant les images AFM brutes de hauteur au format .nid de films minces de matériaux hôtes TADF bleu profond (S1, S3, S4) et de films de référence (alpha-NPD, Alq3). Il inclut aussi les exports XYZ archivés depuis Gwyddion, les fichiers de statistiques et les tableaux d'analyse de rugosité, de longueur de corrélation et de densité spectrale de puissance.",
@@ -1363,6 +1348,21 @@
   "pour_toi": "Cas typique de courbes de force sur un objet biologique viscoélastique (force de flambage plus relaxation dans le temps) : bon exemple pour vérifier que MountainsSPIP sait détecter un événement de rupture sur une courbe et ajuster une relaxation, et piste de contact académique à Princeton (groupe Shaevitz).",
   "donnees": "inconnu",
   "donnees_note": "Prépublication non consultée cette nuit (accès web indisponible) : déclaration de disponibilité des données non vérifiée.",
+  "donnees_url": ""
+ },
+ "doi:10.1016/j.ultramic.2026.114488": {
+  "titre_fr": "UMEX Viewer : suite logicielle d'analyse des données d'AFM haute vitesse et ses applications",
+  "resume": "L'AFM haute vitesse permet de filmer à cadence vidéo la dynamique de biomolécules en solution, mais génère rapidement de très gros volumes de données. Les auteurs présentent UMEX Viewer, une suite logicielle dédiée au traitement et à l'analyse de ces données. L'article décrit l'outil et plusieurs exemples d'applications.",
+  "points": [
+   "Technique : AFM haute vitesse (HS-AFM)",
+   "Échantillon : biomolécules en solution",
+   "Logiciel : UMEX Viewer ; ancien SPIP mentionné"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Publié dans Ultramicroscopy, version prépublication arXiv en libre accès",
+  "pour_toi": "Utilisateur de l'ancien SPIP passé à son propre logiciel gratuit pour l'AFM haute vitesse : contacter Kenichi Umeda (Kanazawa) pour un argumentaire de migration et comparer UMEX Viewer aux fonctions HS-AFM de MountainsSPIP.",
+  "donnees": "inconnu",
+  "donnees_note": "Article non consultable lors de cette veille (accès web indisponible) : déclaration de données à vérifier.",
   "donnees_url": ""
  }
 }
