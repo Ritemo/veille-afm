@@ -1,5 +1,116 @@
 [
 {
+"cat": "logiciels",
+"title": "In‐Situ Correlative SEM/KPFM for Semiconductor Devices and 2D Heterostructures",
+"url": "https://doi.org/10.1002/smll.76778",
+"date": "2026-12-23",
+"source": "OpenAlex",
+"authors": "Prabhu Prasad Swain, Nahid Hosseini, Eveline Mayner, Aleksandra Rađenović et al.",
+"venue": "Small",
+"abstract": "Correlative nanoscale surface characterization benefits from measuring electronic and structural properties in the same environment, which is important for materials science and semiconductor failure analysis. In-situ atomic force microscopy (AFM)-scanning electron microscope (SEM) measurements using self-sensing…",
+"doi": "10.1002/smll.76778",
+"cited_by": 2,
+"group": "Gwyddion",
+"oa": true,
+"oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.76778",
+"id": "doi:10.1002/smll.76778",
+"score": 62,
+"tags": [
+"correlative",
+"revue majeure"
+],
+"imp": 3,
+"pm": "Gwyddion utilisé sur une analyse que MountainsSPIP couvre : à comparer, argumentaire de remplacement.",
+"first_seen": "2026-12-26",
+"themes_sugg": [
+"iv"
+],
+"contact": {
+"nom": "Marcos Penedo",
+"orcid": "https://orcid.org/0000-0002-2936-7354",
+"institution": "École Polytechnique Fédérale de Lausanne",
+"certain": true
+},
+"contact_verif": "2026-12-26",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-26"
+},
+{
+"cat": "logiciels",
+"title": "Film thickness and surface topography metrology for atomic-scale manufacturing: from atomic resolution to scalable inspection",
+"url": "https://doi.org/10.3389/fmech.2026.2018464",
+"date": "2026-12-23",
+"source": "OpenAlex",
+"authors": "Xiaoyang Yi, Chen Xiao, Jinghang Liu, Yinghao Li et al.",
+"venue": "Frontiers in Mechanical Engineering",
+"abstract": "As critical dimensions in advanced semiconductor and emerging-device manufacturing approach the scale of a monolayer or only a few atomic layers, film thickness and surface topography measurements have become key parameters for manufacturing-state assessment and process optimization. However, different measurement…",
+"doi": "10.3389/fmech.2026.2018464",
+"cited_by": 0,
+"group": "Gwyddion",
+"oa": true,
+"oa_url": "https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2026.2018464/pdf",
+"id": "doi:10.3389/fmech.2026.2018464",
+"score": 50,
+"tags": [
+"critical dimension"
+],
+"imp": 3,
+"pm": "Gwyddion utilisé sur une analyse que MountainsSPIP couvre : à comparer, argumentaire de remplacement.",
+"first_seen": "2026-12-26",
+"themes_sugg": [
+"cd"
+],
+"contact": {
+"nom": "Xinhui Wang",
+"institution": "State Key Laboratory of Traction Power",
+"certain": true
+},
+"contact_verif": "2026-12-26",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-26"
+},
+{
+"cat": "litterature",
+"title": "Terahertz scanning probe microscopy: From near‐field nanoscopy to atomic‐scale lightwave electronics",
+"url": "https://doi.org/10.1111/jmi.70218",
+"date": "2026-12-22",
+"source": "OpenAlex",
+"authors": "Jack McLaren, Yaroslav Gerasimenko, Thomas Siday",
+"venue": "Journal of Microscopy",
+"abstract": "Terahertz (THz) radiation directly addresses the low-energy excitations that govern conductivity and collective order in materials. Coupling THz light to the tip of a scanning probe microscope (SPM) adds two capabilities that are otherwise challenging to reach: femtosecond time resolution and spectroscopic access to…",
+"doi": "10.1111/jmi.70218",
+"cited_by": 0,
+"group": "Champ proche (s-SNOM, TERS)",
+"oa": true,
+"oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jmi.70218",
+"id": "doi:10.1111/jmi.70218",
+"score": 20,
+"tags": [],
+"imp": 2,
+"pm": "Tendance scientifique sur une analyse couverte par Mountains : veille de fond utile.",
+"first_seen": "2026-12-26",
+"themes_sugg": [
+"particules",
+"courbes-force",
+"spectral"
+],
+"contact": {
+"nom": "Thomas Siday",
+"orcid": "https://orcid.org/0000-0003-0157-3233",
+"institution": "University of Birmingham",
+"certain": true
+},
+"contact_verif": "2026-12-26",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2026-12-26"
+},
+{
 "cat": "constructeurs",
 "title": "Atomic Force Microscopy Market to Reach US$ 1,019.11",
 "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSW9OMXJMelRQVkdIZ2M1T2hFazRLZHdRTzg0OV9wZEpLU0Z6YS1uNTQ5N2gwc25ENFI0cElkRFFjcUprU3pMVC1WbmxsYkxvVFphdVAwaS1fTXpBOXYwbVp4SHZ5NV81WUhxTGkyMWhiUnhaVzlSTHNWajVSYzBXaVkyc2lZTlNJUG1wNDAyeTVTNUZ1TFMtTHdTc2g1NXpscWdPQnMxZlNlakkzQ2kzbEJ0V0dFWnNTalo0Q3RjRVZCM1g0RkpqUzY1OGJMcmxGSzNaX2Nsd0o1dDFaekRJMjBhaEhsdkdMOVFQQVZ6R0JTaEdZYThFRTFKMEtUdm05Unc5d2lkQ0FveTdWeVlVdmlWS295VnFpZE9QRDZCR2xNZjhXM0xCYmM4TzFVMWpJTXJiNmFBMXZWZnJHc0dyQVRqWVFmcTVRbUs2NmhGVkJ3QjVwZ2dyc3M1T2Q0bmhxbVVxamFpUWZaMmdN?oc=5",
@@ -933,10 +1044,10 @@
 "certain": true
 },
 "contact_verif": "2026-11-26",
-"donnees": "inconnu",
-"donnees_note": "",
+"donnees": "annexes",
+"donnees_note": "Dans l'article ou ses fichiers supplémentaires",
 "donnees_url": "",
-"donnees_verif": "2026-12-11"
+"donnees_verif": "2026-12-26"
 },
 {
 "cat": "litterature",
@@ -1230,7 +1341,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-11"
+"donnees_verif": "2026-12-26"
 },
 {
 "cat": "logiciels",
@@ -1263,7 +1374,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-11"
+"donnees_verif": "2026-12-26"
 },
 {
 "cat": "logiciels",
@@ -1298,7 +1409,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-11"
+"donnees_verif": "2026-12-26"
 },
 {
 "cat": "logiciels",
@@ -1334,7 +1445,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-11"
+"donnees_verif": "2026-12-26"
 },
 {
 "cat": "litterature",
@@ -1372,7 +1483,7 @@
 "donnees": "demande",
 "donnees_note": "Sur demande aux auteurs (déclaration de l'article)",
 "donnees_url": "",
-"donnees_verif": "2026-12-11"
+"donnees_verif": "2026-12-26"
 },
 {
 "cat": "litterature",
@@ -1409,7 +1520,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-11"
+"donnees_verif": "2026-12-26"
 },
 {
 "cat": "constructeurs",
@@ -1489,7 +1600,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-11"
+"donnees_verif": "2026-12-26"
 },
 {
 "cat": "litterature",
@@ -1524,7 +1635,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-11"
+"donnees_verif": "2026-12-26"
 },
 {
 "cat": "litterature",
