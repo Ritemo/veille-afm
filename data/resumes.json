@@ -1364,5 +1364,16 @@
   "donnees": "inconnu",
   "donnees_note": "Article non consultable lors de cette veille (accès web indisponible) : déclaration de données à vérifier.",
   "donnees_url": ""
+ },
+ "t:10ebb2d9258a6ad0": {
+  "titre_fr": "Le marché de la microscopie à force atomique devrait atteindre 1 019,11 millions de dollars",
+  "resume": "Communiqué diffusé par GlobeNewswire sur une étude de marché consacrée à la microscopie à force atomique. Le titre annonce un marché mondial d'environ 1 019,11 millions de dollars à l'horizon de l'étude. La page n'a pas pu être consultée cette nuit : cette fiche est rédigée à partir du titre seul, sans détail sur la période, le taux de croissance ou les acteurs cités.",
+  "points": [
+   "Source : communiqué GlobeNewswire repéré via Google Actualités",
+   "Résultat : marché AFM estimé à environ 1 019,11 millions de dollars (selon le titre)"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Communiqué de presse en accès libre, non consulté cette nuit (site inaccessible depuis le robot).",
+  "pour_toi": "Chiffre de taille de marché à garder pour tes argumentaires et présentations MountainsSPIP ; vérifie la source et la période avant de le citer, ces études payantes étant souvent approximatives."
  }
 }
