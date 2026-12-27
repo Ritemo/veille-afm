@@ -915,8 +915,8 @@
   "acces": "gratuit",
   "acces_note": "Article en accès libre chez l'éditeur (RSC Advances)",
   "pour_toi": "Cartographie de rigidité par résonance de contact traitée avec Gwyddion : bon cas pour montrer la segmentation de phases et les statistiques par région de MountainsSPIP, et Loong-Tak Lim (Guelph) est un contact à approcher.",
-  "donnees": "inconnu",
-  "donnees_note": "Article non consulté cette nuit (site inaccessible depuis le robot) : déclaration de données à vérifier.",
+  "donnees": "annexes",
+  "donnees_note": "Dans l'article ou ses fichiers supplémentaires",
   "donnees_url": ""
  },
  "doi:10.1039/d6nr03456j": {
@@ -1375,5 +1375,52 @@
   "acces": "gratuit",
   "acces_note": "Communiqué de presse en accès libre, non consulté cette nuit (site inaccessible depuis le robot).",
   "pour_toi": "Chiffre de taille de marché à garder pour tes argumentaires et présentations MountainsSPIP ; vérifie la source et la période avant de le citer, ces études payantes étant souvent approximatives."
+ },
+ "doi:10.1002/smll.76778": {
+  "titre_fr": "KPFM corrélé au MEB in situ pour les composants semi-conducteurs et les hétérostructures 2D",
+  "resume": "Les auteurs intègrent un AFM dans un microscope électronique à balayage pour mesurer au même endroit la topographie et le potentiel de surface. Avec des leviers piézorésistifs auto-détectants, l'excitation électrique de la pointe perturbe la lecture, ce qui empêche le KPFM homodyne classique. Ils mettent en place un KPFM hétérodyne en un seul passage, avec une pointe isolée de la jauge piézorésistive et des fréquences d'excitation et de détection séparées, et comparent plusieurs configurations (bandes latérales, harmoniques). Ils montrent aussi que l'irradiation par le faisceau d'électrons modifie le contraste quantitatif du potentiel de surface.",
+  "points": [
+   "Technique : KPFM hétérodyne en un passage dans un MEB, leviers piézorésistifs conducteurs",
+   "Échantillon : hétérostructures 2D et circuits semi-conducteurs",
+   "Logiciel : Gwyddion (repéré par la veille)",
+   "Résultat : cartographie simultanée topographie et potentiel de contact, sensible à l'historique d'exposition au faisceau"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Article en accès libre chez l'éditeur (Wiley, Small).",
+  "pour_toi": "Le corrélatif AFM/MEB et le KPFM sont des cas d'usage Mountains : contacter l'équipe EPFL (Marcos Penedo) avec l'argumentaire de remplacement de Gwyddion et vérifier l'import de leurs fichiers KPFM superposés aux images MEB.",
+  "donnees": "inconnu",
+  "donnees_note": "Article non consulté cette nuit : déclaration de disponibilité des données à vérifier.",
+  "donnees_url": ""
+ },
+ "doi:10.3389/fmech.2026.2018464": {
+  "titre_fr": "Métrologie de l'épaisseur des films et de la topographie de surface pour la fabrication à l'échelle atomique : de la résolution atomique à l'inspection à grande échelle",
+  "resume": "Cette revue part d'un constat : en microélectronique avancée, les dimensions critiques approchent quelques couches atomiques, et les méthodes de mesure d'épaisseur et de topographie ne couvrent ni les mêmes échelles ni les mêmes grandeurs physiques. Les auteurs proposent un cadre multi-échelle allant de la caractérisation locale à l'inspection de grandes surfaces, en passant par la quantification de paramètres régionaux. Ils analysent la portée et la validation de chaque méthode, puis la cohérence entre résultats d'échelles différentes pour piloter les procédés.",
+  "points": [
+   "Technique : revue des méthodes de mesure d'épaisseur et de topographie, de l'AFM à l'inspection grande surface",
+   "Échantillon : films ultraminces de la fabrication semi-conducteur",
+   "Logiciel : Gwyddion (repéré par la veille)",
+   "Résultat : cadre de validation croisée entre échelles plutôt que comparaison méthode par méthode"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Article en accès libre chez l'éditeur (Frontiers).",
+  "pour_toi": "La corrélation multi-échelle et multi-instrument est un argument fort de Mountains : bonne référence pour un contenu marketing semi-conducteur, et piste pour contacter l'équipe (Xinhui Wang) qui utilise Gwyddion.",
+  "donnees": "inconnu",
+  "donnees_note": "Article non consulté cette nuit : déclaration de disponibilité des données à vérifier.",
+  "donnees_url": ""
+ },
+ "doi:10.1111/jmi.70218": {
+  "titre_fr": "Microscopie à sonde locale térahertz : de la nanoscopie en champ proche à l'électronique lumineuse à l'échelle atomique",
+  "resume": "Cette revue présente comment le couplage d'un rayonnement térahertz à la pointe d'un microscope à sonde locale donne à la fois une résolution temporelle femtoseconde et un accès spectroscopique à des excitations de quelques millielectronvolts. Elle compare le s-SNOM THz (diffusion élastique, environ 10 nm de résolution), le STM piloté par onde lumineuse (courant tunnel redressé) et la technique émergente NOTE qui détecte le champ rayonné par le courant tunnel. Les auteurs expliquent le rôle du contrôle de la jonction par AFM et STM et discutent des applications, des semi-conducteurs aux molécules uniques.",
+  "points": [
+   "Technique : s-SNOM THz, LW-STM et émission tunnel optique en champ proche (NOTE)",
+   "Échantillon : semi-conducteurs, excitations collectives, molécules uniques",
+   "Résultat : résolution spatiale d'environ 10 nm en s-SNOM et résolution femtoseconde en LW-STM"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Article en accès libre chez l'éditeur (Wiley, Journal of Microscopy).",
+  "pour_toi": "Veille de fond : ces modes produisent des données spectrales et résolues en temps en chaque pixel, à garder en tête pour le support des cubes hyperspectraux champ proche dans Mountains.",
+  "donnees": "inconnu",
+  "donnees_note": "Article non consulté cette nuit : déclaration de disponibilité des données à vérifier.",
+  "donnees_url": ""
  }
 }
