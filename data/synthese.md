@@ -1,13 +1,13 @@
-**Semaine calme côté logiciels : pas de sortie concurrente ni de citation de Mountains, mais Park et Bruker bougent sur le matériel.**
+**Semaine calme entre les fêtes : deux publications sous Gwyddion et un jeu de données AFM ouvert à tester, pas d'alerte critique.**
 
 # À traiter
 
-- **Haute** [Park Systems mesure les flancs verticaux en AFM](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGQ0TXFFUjlhbTZmNEdURm1hWVlvdDVjU0RBSTlDeFI2d0Z0dkZLa1M1ZjlmWENZY1R6YmZNVVpDTVZWZjBLWnE5OEdjNkR4ZERCZGtZYk0yak1rbFR0NWNHLVBjZHgtRkluTDBrbDlLaE5Ga3ZPVk90dmpfa1d0MG9sYmh4bG9jUmpiR1dhVE5tZXdjMlVfNw?oc=5) : nouvelle capacité de mesure des parois. Action : vérifier que MountainsSPIP importe ces données et propose les bonnes analyses de profil (angle de flanc, rugosité de paroi).
-- **Haute** [Bruker lance une plateforme d'imagerie multimodale](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNVZ5UjJ4MlZscUFLLV81TUJ4cVFrdXdRdDNrN3NST3BiYm00bUphVUllYVNuRlgyU3dtYWxVUmd5elFxRTVTQ3JuUmJzNEdzSm1JNmNFa29kQVdxcURFVnY3MS01aXo2V3A1QVVfeFNtV01WSTNDUzM1eDdpZUV1ZTNqRE5rQlRZbDVtRDBfUnQwUHlyV0t4aU1DN0h6TmtqYllPdEtiYVV4bF9qbERCZU4zdk5TZ1BaN2NTOWpJc1JhMEsyQTRWLWxoZk5tOEdCSHc4Rkd2c2ZPdjhyUXBMaA?oc=5) pour organoïdes et tissus en 3D (niveau baissé de Critique : surtout bio, AFM pas central). Action : regarder si l'AFM y figure et si la corrélation multimodale est une piste pour Mountains.
-- **Haute** [Wrinkles et mouillage anisotrope](https://doi.org/10.48550/arxiv.2612.25408) analysés sous Gwyddion. Action : cas typique de rugosité directionnelle, bon exemple pour l'argumentaire de remplacement.
+- [Corrélatif SEM/KPFM in situ pour semi-conducteurs et hétérostructures 2D](https://doi.org/10.1002/smll.76778) (Small) : traitement KPFM fait sous Gwyddion. Regarde si l'imagerie corrélative SEM + KPFM est bien couverte par MountainsSPIP, bon exemple pour l'argumentaire de remplacement.
+- [Métrologie d'épaisseur de film et de topographie pour la fabrication à l'échelle atomique](https://doi.org/10.3389/fmech.2026.2018464) (Frontiers in Mech. Eng.) : revue qui s'appuie sur Gwyddion. Piste de contact pour l'auteur et de cas d'usage métrologie.
+- [Jeu de données AFM sur la croissance d'oxyde](https://huggingface.co/datasets/MingxiangLi/frontierphysics-alt-afm-oxide-growth-identifiability) (Hugging Face) : télécharge-le et vérifie que MountainsSPIP importe ses fichiers sans souci.
 
 # À garder en tête
 
-- [Poudres de prophylaxie dentaire](https://doi.org/10.3390/ma19245403) : rugosité mesurée avec NanoScope Analysis, piste de référence en dentaire.
-- [Ferroélectricité induite par cavité](https://doi.org/10.48550/arxiv.2612.19695) : PFM sur SrTiO3, veille de fond.
-- Park organise un webinaire sur la SICM.
+- [Microrhéologie multi-échelle d'un scaffold neural face à la moelle épinière](https://doi.org/10.1021/acs.nanolett.6c05361) (Nano Letters) : mécanique des tissus mous, proche de tes thèmes nanomécaniques.
+- [Élasticité transitoire des condensats TPX2](https://doi.org/10.64898/2026.12.18.775353) (bioRxiv) : courbes de force sur matière biologique molle.
+- [Revue sur la microscopie à sonde THz](https://doi.org/10.1111/jmi.70218) (J. Microscopy) : tendance champ proche à suivre.
