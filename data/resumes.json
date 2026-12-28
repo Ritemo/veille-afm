@@ -1422,5 +1422,21 @@
   "donnees": "inconnu",
   "donnees_note": "Article non consulté cette nuit : déclaration de disponibilité des données à vérifier.",
   "donnees_url": ""
+ },
+ "doi:10.1021/acs.nanolett.6c05361": {
+  "titre_fr": "La microrhéologie multi-échelle révèle une incompatibilité mécanique entre un échafaudage neural et le tissu de moelle épinière",
+  "resume": "Les auteurs se demandent si un échafaudage pour la moelle épinière qui a la même rigidité moyenne que le tissu natif est vraiment compatible mécaniquement. Ils comparent un assemblage de moelle épinière issu de cellules souches avec la substance blanche et la substance grise de rat, par microrhéologie AFM en force imposée (fluage), modèles constitutifs et apprentissage automatique interprétable. La rigidité élastique est identique, mais les analyses en loi de puissance et poroélastique montrent un fluage long (1 à 10 s) et un coefficient de transport effectif environ 100 fois plus élevé dans l'échafaudage. Un indice de compatibilité mécanique combinant ces paramètres fait ressortir des écarts que la seule rigidité masque.",
+  "points": [
+   "Technique : microrhéologie AFM en force imposée (fluage), modèles en loi de puissance, poroélastique et viscoélastique hiérarchique",
+   "Échantillon : assemblage de moelle épinière à partir de cellules souches, substances blanche et grise de rat",
+   "Logiciel : apprentissage automatique interprétable, outil d'analyse non précisé dans le résumé",
+   "Résultat : rigidité égale mais transport environ 100 fois plus élevé et tissu natif environ 2 fois plus visqueux et rigide"
+  ],
+  "acces": "payant",
+  "acces_note": "Article Nano Letters (ACS) en accès payant.",
+  "pour_toi": "Bon exemple pour plaider des fonctions d'analyse de fluage AFM (loi de puissance, poroélasticité) au-delà du simple module de Young dans MountainsSPIP ; groupe de Guang-Kui Xu (Xi'an Jiaotong) à suivre.",
+  "donnees": "inconnu",
+  "donnees_note": "Article payant non consulté : déclaration de disponibilité des données non vérifiée.",
+  "donnees_url": ""
  }
 }
