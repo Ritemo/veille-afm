@@ -1,7 +1,13 @@
 {
- "maj": "2026-12-28T08:17+00:00",
+ "maj": "2026-12-29T08:27+00:00",
  "version_requetes": 5,
- "nouveaux": 112,
- "total": 100,
- "erreurs": []
+ "nouveaux": 36,
+ "total": 101,
+ "erreurs": [
+  "OpenAlex Gwyddion : HTTP Error 429: Too Many Requests",
+  "OpenAlex Courbes de force : HTTP Error 429: Too Many Requests",
+  "OpenAlex Résonance de contact : HTTP Error 429: Too Many Requests",
+  "OpenAlex AFM-IR / nanoIR : HTTP Error 429: Too Many Requests",
+  "OpenAlex Machine learning et AFM : HTTP Error 429: Too Many Requests"
+ ]
 }
