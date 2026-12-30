@@ -1438,5 +1438,17 @@
   "donnees": "inconnu",
   "donnees_note": "Article payant non consulté : déclaration de disponibilité des données non vérifiée.",
   "donnees_url": ""
+ },
+ "t:622e8228d2b8f4d0": {
+  "titre_fr": "Le marché de la microscopie à force atomique atteindrait 1 019,11 millions de dollars en 2034 (croissance annuelle de 6,95 %), porté par la métrologie des semi-conducteurs et la recherche nanométrique",
+  "resume": "Le cabinet The Insight Partners publie une étude de marché sur la microscopie à force atomique, reprise par Yahoo Finance. D'après le titre, le marché mondial de l'AFM atteindrait 1 019,11 millions de dollars en 2034, avec une croissance annuelle moyenne de 6,95 %. Les deux moteurs annoncés sont la métrologie des semi-conducteurs et la recherche à l'échelle nanométrique. Cette fiche repose sur le titre seul : la page n'était pas accessible cette nuit, et on ne sait donc pas quels constructeurs sont cités.",
+  "points": [
+   "Source : communiqué de The Insight Partners repris par Yahoo Finance",
+   "Résultat : environ 1 milliard de dollars en 2034, croissance annuelle de 6,95 %",
+   "Moteurs : métrologie des semi-conducteurs et recherche nanométrique"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Communiqué de presse en accès libre ; le rapport complet est sans doute payant.",
+  "pour_toi": "Des chiffres de marché tout prêts pour tes argumentaires et ta feuille de route ; la croissance tirée par les semi-conducteurs confirme l'intérêt de soigner les analyses de métrologie industrielle (rugosité, hauteurs de marche, CD) dans MountainsSPIP."
  }
 }
