@@ -1450,5 +1450,20 @@
   "acces": "gratuit",
   "acces_note": "Communiqué de presse en accès libre ; le rapport complet est sans doute payant.",
   "pour_toi": "Des chiffres de marché tout prêts pour tes argumentaires et ta feuille de route ; la croissance tirée par les semi-conducteurs confirme l'intérêt de soigner les analyses de métrologie industrielle (rugosité, hauteurs de marche, CD) dans MountainsSPIP."
+ },
+ "doi:10.1021/acsnano.6c13803": {
+  "titre_fr": "Réduire les défauts électroniquement actifs du CrSBr en maîtrisant sa croissance",
+  "resume": "Les auteurs cherchent à contrôler la densité de défauts atomiques dans le CrSBr, un matériau magnétique en couches, pendant sa croissance par transport chimique en phase vapeur. Ils relient les conditions de croissance aux concentrations de défauts mesurées par AFM conducteur (C-AFM), en suivant un défaut à forte signature électronique appelé D*. En jouant sur la stoechiométrie des précurseurs et la température, ils divisent sa concentration jusqu'à un facteur dix : des conditions riches en soufre et en brome et une température plus basse limitent les défauts. Les mesures C-AFM, la modélisation thermodynamique et des calculs DFT pointent vers un complexe lié à une lacune de soufre.",
+  "points": [
+   "Technique : AFM conducteur (C-AFM) pour compter et identifier les défauts",
+   "Échantillon : cristaux de CrSBr obtenus par transport chimique en phase vapeur",
+   "Résultat : densité du défaut D* réduite jusqu'à un ordre de grandeur selon les conditions de croissance"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Prépublication arXiv en libre accès (article publié dans ACS Nano).",
+  "pour_toi": "Cas d'usage typique du comptage de défauts sur cartes de courant C-AFM : bon exemple pour vérifier que MountainsSPIP sait détecter et compter automatiquement des points sur une carte de conduction, et piste de contact au MIT (Julian Klein).",
+  "donnees": "inconnu",
+  "donnees_note": "Déclaration de disponibilité des données non vérifiée : l'article n'a pas pu être ouvert cette nuit.",
+  "donnees_url": ""
  }
 }
