@@ -1,5 +1,61 @@
 [
 {
+"cat": "logiciels",
+"title": "Predicting specular reflectance on multiscale metallic surfaces",
+"url": "https://doi.org/10.1088/2752-5724/aed3a6",
+"date": "2026-12-29",
+"source": "OpenAlex",
+"authors": "Zhiyuan Huang, Jinliang Hu, Yong Zhao, Hua-Ping Zhang et al.",
+"venue": "Materials Futures",
+"abstract": "Predicting specular reflectance from measured surface morphology remains a long-standing challenge in precision metallic optics, because realistic reflector surfaces rarely contain a single roughness scale. Here we examine how deviations from classical roughness–reflectance relations may arise from metrology–optics…",
+"doi": "10.1088/2752-5724/aed3a6",
+"cited_by": 0,
+"group": "NanoScope Analysis",
+"oa": true,
+"oa_url": "https://iopscience.iop.org/article/10.1088/2752-5724/aed3a6/pdf",
+"id": "doi:10.1088/2752-5724/aed3a6",
+"score": 40,
+"tags": [],
+"imp": 3,
+"pm": "NanoScope Analysis utilisé sur une analyse que MountainsSPIP couvre : à comparer, argumentaire de remplacement.",
+"first_seen": "2027-01-01",
+"themes_sugg": [
+"particules"
+],
+"contact": {
+"nom": "Hua-Ping Zhang",
+"institution": "Songshan Lake Materials Laboratory",
+"certain": true
+},
+"contact_verif": "2027-01-01",
+"donnees": "inconnu",
+"donnees_note": "",
+"donnees_url": "",
+"donnees_verif": "2027-01-01"
+},
+{
+"cat": "constructeurs",
+"title": "Helium Ion Microscopes Market Growth by 2035 as Advanced Semiconductor Inspection Needs Expand",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU0ZtWlRqNjJTMDJqZV9oV1RWYnd4d1NCbGoya05lRnFpdXZiLUJKbDV0Qy1pWDdyZ3VuU3d3OVdDOEFpXzYteGJlZ2VicE1HYU95Z2x2MHJEWWJTNnpjQllTVXViY1JGd2xmbGF1OTI2RXpiSFhidElZMWZ2MUZrU0hBeWhEdzVFUml0UThYNEktX3VoRHd6WXRXLUlpMmtmQjl0aE05bjQzeUthOXEwS0ZfazNMbDk0QWw4OU8wSlIzUQ?oc=5",
+"date": "2026-12-31",
+"source": "Google Actualités",
+"authors": "",
+"venue": "IndexBox",
+"abstract": "",
+"doi": "",
+"cited_by": 0,
+"group": "Park Systems",
+"oa": true,
+"oa_url": "",
+"id": "t:d40ef08eb485f739",
+"score": 30,
+"tags": [],
+"imp": 2,
+"pm": "Actualité Park Systems : contexte marché.",
+"first_seen": "2027-01-01",
+"themes_sugg": []
+},
+{
 "cat": "litterature",
 "title": "Growth-Controlled Suppression of Electronically Active Defects in CrSBr",
 "url": "https://doi.org/10.1021/acsnano.6c13803",
@@ -797,7 +853,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17"
+"donnees_verif": "2027-01-01"
 },
 {
 "cat": "litterature",
@@ -832,10 +888,10 @@
 "certain": true
 },
 "contact_verif": "2026-12-02",
-"donnees": "inconnu",
-"donnees_note": "",
+"donnees": "demande",
+"donnees_note": "Sur demande aux auteurs (déclaration de l'article)",
 "donnees_url": "",
-"donnees_verif": "2026-12-17"
+"donnees_verif": "2027-01-01"
 },
 {
 "cat": "sorties",
@@ -1193,12 +1249,12 @@
 "venue": "Nature Communications",
 "abstract": "Friction at solid-liquid interfaces is typically interpreted through classical contact mechanics, but molecular origins of gas-bubble friction in aqueous environments remain elusive. Here we report the direct quantification of gas-bubble friction at solid surfaces using atomic force microscopy with nanonewton…",
 "doi": "10.1038/s41467-026-79472-y",
-"cited_by": 0,
+"cited_by": 1,
 "group": "Courbes de force",
 "oa": true,
 "oa_url": "https://www.nature.com/articles/s41467-026-79472-y_reference.pdf",
 "id": "doi:10.1038/s41467-026-79472-y",
-"score": 30,
+"score": 32,
 "tags": [
 "revue majeure"
 ],
@@ -1985,7 +2041,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [],
 "contact": {
 "nom": "Sujit Das",
@@ -2181,7 +2237,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [],
 "contact": {
 "nom": "Alexander S. Parker",
@@ -2213,7 +2269,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "particules"
 ],
@@ -2249,7 +2305,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "spectral",
 "afm-ir"
@@ -2285,7 +2341,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "spectral"
 ],
@@ -2319,7 +2375,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [],
 "contact": {
 "nom": "Khalid Thamer Althagafy",
@@ -2385,7 +2441,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [],
 "contact": {
 "nom": "Kazukuni Tahara",
@@ -2419,7 +2475,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "clustering"
 ],
@@ -2454,7 +2510,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [],
 "contact": {
 "nom": "Chandra Sekhar Rakurty",
@@ -2486,7 +2542,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [],
 "contact": {
 "nom": "Özge Sağlam",
@@ -2591,7 +2647,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "courbes-force",
 "clustering",
@@ -2669,7 +2725,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "courbes-force"
 ],
@@ -2794,7 +2850,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [],
 "contact": {
 "nom": "Rupali Agnihotri",
@@ -2826,10 +2882,10 @@
 "first_seen": "2026-10-31",
 "oa": true,
 "oa_url": "https://www.nature.com/articles/s41467-026-78049-z_reference.pdf",
-"donnees": "inconnu",
-"donnees_note": "",
+"donnees": "demande",
+"donnees_note": "Sur demande aux auteurs (déclaration de l'article)",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "iv"
 ],
@@ -2929,7 +2985,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "particules"
 ],
@@ -2966,7 +3022,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "courbes-force"
 ],
@@ -2998,10 +3054,10 @@
 "first_seen": "2026-10-31",
 "oa": true,
 "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.75372",
-"donnees": "inconnu",
-"donnees_note": "",
+"donnees": "demande",
+"donnees_note": "Sur demande aux auteurs (déclaration de l'article)",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [],
 "contact": {
 "nom": "Jan Schultheiß",
@@ -3036,7 +3092,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "spectral",
 "cd"
@@ -3074,7 +3130,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "iv"
 ],
@@ -3111,7 +3167,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "cd"
 ],
@@ -3208,7 +3264,7 @@
 "donnees": "inconnu",
 "donnees_note": "",
 "donnees_url": "",
-"donnees_verif": "2026-12-17",
+"donnees_verif": "2027-01-01",
 "themes_sugg": [
 "courbes-force"
 ],
