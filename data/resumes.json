@@ -1465,5 +1465,32 @@
   "donnees": "inconnu",
   "donnees_note": "Déclaration de disponibilité des données non vérifiée : l'article n'a pas pu être ouvert cette nuit.",
   "donnees_url": ""
+ },
+ "doi:10.1088/2752-5724/aed3a6": {
+  "titre_fr": "Prédire la réflectance spéculaire de surfaces métalliques multi-échelles",
+  "resume": "Les auteurs cherchent à relier la topographie mesurée d'une surface métallique à sa réflectance spéculaire, quand plusieurs échelles de rugosité coexistent. Sur des couches minces de verre métallique Zr50Cu50 dont seule la topographie varie, ils construisent une rugosité optiquement effective à partir de mesures AFM, corrigée par un facteur d'amplification calibré, et ajoutent la couverture de particules mesurée au MEB comme surface inactive. Ce modèle de type Davies décrit la réflectance entre 500 et 1500 nm avec une erreur moyenne inférieure à 0,38 point, et prédit un échantillon non utilisé pour la calibration avec une erreur de 0,11 point (facteur fixé à 5,9).",
+  "points": [
+   "Technique : AFM pour la rugosité, MEB pour la couverture de particules, spectroscopie de réflectance 500 à 1500 nm",
+   "Échantillon : couches minces de verre métallique Zr50Cu50",
+   "Logiciel : NanoScope Analysis repéré par le robot, non vérifié dans le texte",
+   "Résultat : une mesure de rugosité sur une fenêtre finie sous-estime la variance de hauteur utile en optique"
+  ],
+  "acces": "gratuit",
+  "acces_note": "Article en accès libre chez l'éditeur (IOP, Materials Futures).",
+  "pour_toi": "Bon cas d'usage pour MountainsSPIP : combiner rugosité AFM multi-échelle (filtrage, fenêtres de mesure, PSD) et détection de particules, à proposer à l'équipe de Hua-Ping Zhang (Songshan Lake) face à NanoScope Analysis.",
+  "donnees": "inconnu",
+  "donnees_note": "Article non consulté cette nuit (accès web indisponible) : déclaration de disponibilité des données à vérifier.",
+  "donnees_url": ""
+ },
+ "t:d40ef08eb485f739": {
+  "titre_fr": "Marché des microscopes à ions hélium : croissance attendue d'ici 2035 portée par l'inspection des semi-conducteurs",
+  "resume": "Fiche rédigée à partir du seul titre, la page n'ayant pas pu être lue cette nuit. Il s'agit d'une étude de marché IndexBox sur les microscopes à ions hélium, qui annonce une croissance jusqu'en 2035 liée aux besoins d'inspection des semi-conducteurs avancés. Park Systems y est associé par le robot, probablement parmi les acteurs cités.",
+  "points": [
+   "Source : étude de marché IndexBox, relayée par Google Actualités",
+   "Sujet : microscopie à ions hélium et inspection des semi-conducteurs"
+  ],
+  "acces": "inconnu",
+  "acces_note": "Page de l'actualité non consultée cette nuit.",
+  "pour_toi": "Simple contexte marché : confirme que l'inspection semi-conducteurs tire l'imagerie haute résolution, segment où Park Systems pousse ses AFM industriels ; rien à faire dans l'immédiat."
  }
 }
